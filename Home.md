@@ -1,4 +1,4 @@
-﻿# Town of Us Mega Chujowe Extension â€” Roles & Modifiers
+﻿# Town of Us Mega Chujowe Extension ” Roles & Modifiers
 
 ---
 
