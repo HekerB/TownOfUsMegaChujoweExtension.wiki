@@ -35,8 +35,10 @@ The Falcon is an investigative Crewmate who can mark players to track their move
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Falcon Cooldown | The cooldown on the place-mark button | Time | 20s |
-| Mark Duration | How long the mark remains active on the target | Time | 15s |
+| Falcon Cooldown | Cooldown before the zoom can be used again | Time | 25s |
+| Zoom Duration | How long the camera remains zoomed out | Time | 10s |
+| Zoom Distance | Camera zoom multiplier distance | Multiplier | 6.0x |
+| Max Uses | Maximum number of zooms allowed per round | Number | 0 (Unlimited) |
 
 ---
 
@@ -49,8 +51,8 @@ The Sage can read vital signs or commune with the deceased to identify alignment
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Scan Cooldown | Cooldown between alignment scans | Time | 30s |
-| Max Scans | The maximum number of scans allowed per round | Number | 3 |
+| Scan Cooldown | Cooldown between alignment scans | Time | 20s |
+| Max Compares | The maximum number of alignment compares allowed per game | Number | 5 |
 
 ---
 
@@ -63,11 +65,12 @@ The Vanisher is a Crewmate Swooper. You can Vanish to turn completely invisible 
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Vanish Cooldown | Time before you can vanish again | Time | 30s |
+| Vanish Cooldown | Time before you can vanish again | Time | 25s |
 | Vanish Duration | Time you remain invisible | Time | 10s |
-| Max Uses | Limit on vanishes per round | Number | 3 |
+| Max Uses | Limit on vanishes per round | Number | 0 (Unlimited) |
 | Detection Enabled | Toggle if bad players get a warning circle | Toggle | True |
-| Detection Radius | Size of the warning detection radius | Multiplier | 1.0x |
+| Detection Radius | Size of the warning detection radius | Multiplier | 5.0x |
+| Notification Cooldown | Time between warning notifications | Time | 5s |
 
 ---
 
@@ -81,8 +84,11 @@ Armed with stakes, the Vampire Hunter can shoot suspects. If they shoot a Vampir
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Stake Cooldown | Cooldown between stake shots | Time | 25s |
-| Stake Count | Number of stakes the Hunter starts with | Number | 2 |
-| Suicide On Misfire | Whether shooting a Crewmate kills the Hunter | Toggle | True |
+| Max Failed Stakes | Number of failed stakes allowed before self-killing | Number | 5 |
+| Can Self Report | Allow the Hunter to self-report bodies | Toggle | True |
+| Can Stake Round One | Allow staking in the first round | Toggle | False |
+| Self Kill On Failure | Toggle if Hunter dies immediately on a failed stake | Toggle | False |
+| Min Vampires | Minimum number of vampires required for the role to spawn | Number | 2 |
 
 ---
 
@@ -95,8 +101,8 @@ The President has a custom Vote Bank. During meetings, they can choose to **Abst
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Starting Vote Bank | Number of votes in the bank at the start | Number | 1 |
-| Max Vote Bank | Maximum votes that can be stored | Number | 5 |
+| Starting Vote Bank | Number of votes in the bank at the start | Number | 2 |
+| Max Vote Bank | Maximum votes that can be stored | Number | 10 |
 | Votes Gained Per Abstain | How many bonus votes are added when abstaining | Number | 1 |
 
 ---
@@ -110,8 +116,12 @@ The Bodyguard can shield a target player. If that player is attacked, the Bodygu
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Shield Cooldown | Time between applying shields | Time | 30s |
-| Shield Duration | How long the protective shield lasts | Time | 15s |
+| Dies After Kill | Toggle whether the bodyguard dies after protecting a target | Toggle | True |
+| Only Target Attacker | Shield only targets attacks from enemies | Toggle | True |
+| Show Backlash Arrow | Show direction indicator arrow towards the attacker | Toggle | True |
+| Green Name On Attacker | Attacker name appears green for the bodyguard | Toggle | True |
+| Backlash Window | Duration of the backlash arrow tracking | Time | 10s |
+| Kill Window | Timeframe during which bodyguard can eliminate the threat | Time | 8s |
 
 ---
 
@@ -124,9 +134,12 @@ The Gardener plants protective garden zones on the map. Any player standing insi
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Garden Cooldown | Cooldown between planting gardens | Time | 35s |
-| Garden Duration | How long the garden zone remains active | Time | 12s |
-| Notify Attack Blocked | Toggle if the Gardener gets notified about blocked kills | Toggle | True |
+| Garden Cooldown | Cooldown between planting gardens | Time | 20s |
+| Max Gardens | Maximum number of active gardens allowed | Number | 5 |
+| Garden size | Radius of the planted garden zone | Multiplier | 0.25x |
+| Gardens Removed After Round | Gardens disappear after a meeting ends | Toggle | True |
+| Get Uses From Tasks | Earn additional garden uses by completing tasks | Toggle | False |
+| Garden Feedback | Notify the Gardener when a kill is blocked | Toggle | True |
 
 ---
 
@@ -139,10 +152,13 @@ The Doctor can inject chemicals into players. After a short delay, the target re
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Injection Cooldown | Cooldown before injecting another target | Time | 25s |
-| Shield Weight | Chance for the boost to be a shield | Percentage | 33% |
-| Speed Weight | Chance for the boost to be speed | Percentage | 33% |
-| Vision Weight | Chance for the boost to be enhanced vision | Percentage | 34% |
+| Injection Cooldown | Cooldown before injecting another target | Time | 30s |
+| Effect Delay | Time before the chemical effect activates | Time | 3s |
+| Effect Duration | Duration of the boost effect | Time | 30s |
+| Initial Uses | Number of chemical darts Doctor starts with | Number | 3 |
+| Can Give Negative Effects | Toggle chance for injection to cause side-effects | Toggle | False |
+| Doctor Sees Shield | Doctor can see active shield visuals | Toggle | True |
+| Target Sees Shield | Target player can see their own shield visuals | Toggle | True |
 
 ---
 
@@ -155,8 +171,10 @@ The Evoker casts a verification circle on players during meetings. If a player i
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Verify Cooldown | Cooldown between verification attempts | Time | 25s |
-| Max Verifications | Limit of verification attempts per game | Number | 2 |
+| Blind Duration | How long the blindness flash lasts on killers | Time | 8s |
+| Blind Cooldown | Cooldown between blind casts | Time | 37.5s |
+| Crew Killers Blinded | Toggle if Crewmate killers (like VH) are blinded too | Toggle | False |
+| Cant Verify | Disable meeting verification, making it a pure utility role | Toggle | False |
 
 ---
 
@@ -169,8 +187,8 @@ The Forestaller has the unique ability to delay meetings or prevent reports for 
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Delay Duration | Time added to emergency or report delay | Time | 10s |
-| Forestall Cooldown | Time before the ability can be used again | Time | 40s |
+| Extra Short Tasks | Number of short tasks assigned to Forestaller | Number | 1 |
+| Extra Long Tasks | Number of long tasks assigned to Forestaller | Number | 1 |
 
 ---
 
@@ -183,23 +201,26 @@ The Mirage places a decoy clone of themselves or a random player. If anyone inte
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Decoy Cooldown | Time between placing decoys | Time | 30s |
-| Decoy Duration | How long the clone remains on the map | Time | 15s |
-| Lookout Notification | Toggle if a chat alert is shown at the start of the next meeting | Toggle | True |
+| Decoy Cooldown | Time between placing decoys | Time | 25s |
+| Initial Uses | Total number of decoys available (0 is unlimited) | Number | 0 (Unlimited) |
+| Reveal Interactor Role | Decoy trigger reveals the role of whoever popped it | Toggle | False |
+| Arrow Time | How long the tracking arrow stays active after decoy pops | Time | 6s |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/PortalMaker.png" />Portalmaker
 #### **Crewmate Support**
 
-The Portalmaker is a Crewmate that can place two portals on the map. Press Place Portal to start a 3-second channel; the portal is placed where you stood when you clicked. Once both portals are placed, any player (including the Portalmaker) can use them to teleport between the two locations.
+The Portalmaker is a Crewmate that can place two portals on the map. Press Place Portal to start a channel; the portal is placed where you stood when you clicked. Once both portals are placed, any player (including the Portalmaker) can use them to teleport between the two locations.
 
 #### Game Options
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Place Portal Cooldown | The cooldown on the place-portal button | Time | 20s |
-| Use Portal Cooldown | The cooldown on the use-portal button | Time | 10s |
+| Portal Cooldown | Cooldown to deploy a portal | Time | 15s |
+| Teleport Cooldown | Cooldown before using a portal again | Time | 20s |
+| Placement Delay | Channeling duration when deploying a portal | Time | 5s |
+| Portal Uses | Number of portal sets available | Number | 2 |
 
 ---
 
@@ -213,8 +234,12 @@ The Trapper places traps on vents. If an Impostor or Neutral uses a trapped vent
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Trap Cooldown | Cooldown between trap deployments | Time | 25s |
-| Trap Duration | How long the target remains immobilized | Time | 5s |
 | Max Traps | Limit of traps active simultaneously | Number | 3 |
+| Trap Targets | Which factions can trigger the trap | Enum | Impostors and Neutrals |
+| Arrow Target | What the tracking arrow points to (Vent / Person) | Enum | Vent |
+| Trap Duration | How long the target remains immobilized | Time | 4s |
+| Arrow Duration | How long the warning arrow is shown to the Trapper | Time | 4.5s |
+| Trap Rounds Last | Number of rounds a vent trap remains active | Number | 3 |
 
 ---
 
@@ -230,7 +255,11 @@ The Astral Impostor can project themselves into an astral form to roam the map f
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Astral Cooldown | Cooldown before projecting | Time | 30s |
-| Astral Duration | How long you can remain in astral form | Time | 10s |
+| Astral Duration | How long you can remain in astral form | Time | 15s |
+| Teleport Invisibility Enabled | Turns invisible briefly after teleporting back to physical form | Toggle | True |
+| Teleport Invisibility Duration | Duration of the physical form invisibility | Time | 5s |
+| Die If No Kill During Phase | Dying if phase expires without achieving a kill | Toggle | True |
+| Can Vent | Allow venting | Toggle | True |
 
 ---
 
@@ -243,9 +272,10 @@ The Speedy Impostor can activate a temporary adrenaline surge, dramatically incr
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Boost Multiplier | Speed increase factor | Multiplier | 1.5x |
-| Boost Duration | How long the speed boost lasts | Time | 5s |
-| Boost Cooldown | Time before boosting again | Time | 25s |
+| Boost Multiplier | Speed increase factor | Multiplier | 2.0x |
+| Boost Duration | How long the speed boost lasts | Time | 10s |
+| Boost Cooldown | Time before boosting again | Time | 20s |
+| Can Vent | Allow venting | Toggle | True |
 
 ---
 
@@ -259,7 +289,11 @@ The Detonator attaches C4 charges to players. Once attached, they can detonate a
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Attach Cooldown | Cooldown to plant C4 on a victim | Time | 25s |
-| Detonation Range | Distance from which bombs can be triggered | Multiplier | 1x |
+| Detonation Range | Distance from which bombs can be triggered | Multiplier | 0.2x |
+| Max Kills | Maximum kills from a single detonation | Number | 3 |
+| Can Vent | Allow venting | Toggle | True |
+| Manual Detonate Delay | Delay before detonation button becomes clickable after plant | Time | 10s |
+| Attach Duration | Required close-proximity range to plant C4 | Time | 1.0s |
 
 ---
 
@@ -272,8 +306,11 @@ The Kamikaze Impostor can self-destruct, creating a massive explosion that kills
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Explosion Radius | Distance affected by the suicide blast | Multiplier | 1x |
-| Charge Cast Time | Delay before detonation | Time | 3s |
+| Explosion Radius | Distance affected by the suicide blast | Multiplier | 0.2x |
+| Max Kills | Limit on players eliminated in the blast | Number | 3 |
+| Show Radius Indicator | Display a circle showing the blast area | Toggle | True |
+| Can Suicide First Round | Allow detonation in the first round | Toggle | False |
+| Can Vent | Allow venting | Toggle | True |
 
 ---
 
@@ -286,8 +323,9 @@ The Outlaw is a sniper Impostor who can shoot targets from long range, bypassing
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Snipe Cooldown | Cooldown between shots | Time | 30s |
-| Snipe Range | Distance from which they can shoot | Multiplier | 1.5x |
+| Kill Cooldown | Cooldown between sniper shots | Time | 25s |
+| Double Kill Window | Time window after a kill during which cooldown is reduced | Time | 3s |
+| Bonus Kills | Extra bullets loaded per reload | Number | 1 |
 
 ---
 
@@ -300,8 +338,11 @@ The Witch curses players during the round. When a meeting starts, all cursed pla
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Hex Cooldown | Cooldown to curse a target | Time | 25s |
-| Max Hexes Per Round | Limit on curses applied per round | Number | 2 |
+| Hex Cooldown | Cooldown to curse a target | Time | 32.5s |
+| Additional Cooldown | Extra cooldown added per hex cast | Time | 2.5s |
+| Spell Casting Duration | Delay required to hex a victim | Time | 2s |
+| Meetings Until Death | Meetings survival limit for spellbound victims | Number | 1 |
+| Can Spell First Round | Allow hexing in the first round | Toggle | True |
 
 ---
 
@@ -314,8 +355,12 @@ The Poisoner poisons targets. Victims do not die immediately; instead, they are 
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Poison Cooldown | Cooldown to apply poison | Time | 25s |
-| Time to Die | Delay before the poisoned player perishes | Time | 15s |
+| Poison Cooldown | Cooldown to apply contact poison | Time | 25s |
+| Vine Cooldown | Cooldown for remote vine poison kills | Time | 30s |
+| Can Vent | Allow venting | Toggle | True |
+| Poison Duration | Delay before contact poison kills victim | Time | 5s |
+| Vine Duration | Delay before vine poison kills victim | Time | 3s |
+| Vine Range | Distance for the remote vine attack | Multiplier | 5.0x |
 
 ---
 
@@ -329,8 +374,13 @@ The RC-XD Impostor deploys a remote-controlled explosive toy car. They drive the
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Deploy Cooldown | Cooldown to release the car | Time | 30s |
-| RC-XD Battery | Operating duration of the car | Time | 15s |
-| Explosion Range | Blast radius of the RC car | Multiplier | 1.2x |
+| RC-XD Battery | Operating duration of the car | Time | 10s |
+| Explosion Range | Blast radius of the RC car | Multiplier | 0.2x |
+| Max Kills | Maximum kills from one car explosion | Number | 3 |
+| Max Speed | Driving speed multiplier of the car | Multiplier | 4.5x |
+| Allow Early Detonation | Let the player detonate manually before battery drains | Toggle | True |
+| Can Use In First Round | Allow deploying in the first round | Toggle | False |
+| Can Vent | Allow venting | Toggle | True |
 
 ---
 
@@ -343,8 +393,13 @@ The Wraith can enter a ghost-like phase, allowing them to pass through solid wal
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Phase Cooldown | Cooldown before phasing | Time | 35s |
-| Phase Duration | How long the phase lasts | Time | 8s |
+| Dash Cooldown | Cooldown for the speed dash | Time | 30s |
+| Lantern Cooldown | Cooldown before deploying another teleport lantern | Time | 20s |
+| Can Use Lantern | Enable/disable lantern teleportation | Toggle | True |
+| Can Vent | Allow venting | Toggle | True |
+| Dash Duration | How long the speed dash lasts | Time | 3.5s |
+| Lantern Duration | Lifespan of the deployed lantern | Time | 10s |
+| Invisible Duration | How long the Wraith remains invisible after teleport | Time | 3.1s |
 
 ---
 
@@ -357,8 +412,13 @@ The Charlatan can swap the names and colors of two players during the round, cre
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Swap Cooldown | Cooldown to perform swaps | Time | 25s |
-| Swap Duration | How long the name/color swap lasts | Time | 15s |
+| Swap Cooldown | Cooldown to perform appearance swap | Time | 10s |
+| Max Swaps | Limit of swaps allowed per round | Number | 0 (Unlimited) |
+| Swap Duration | Duration of the name/color swap | Time | 2.5s |
+| Reset Cooldowns Together | Resets both kill and swap cooldowns at the same time | Toggle | True |
+| Deceive Enabled | Enables the Charlatan's deception ability | Toggle | True |
+| Deceive Base Duration | How long deception effects remain active | Time | 15s |
+| Deceive Duration Per Kill | Adds extra deception duration per successful kill | Time | 2.5s |
 
 ---
 
@@ -371,8 +431,14 @@ The Hacker has remote access to map vitals and admin systems, allowing them to m
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Hacking Cooldown | Cooldown before hacking systems | Time | 25s |
-| Hack Duration | How long the remote systems feed remains active | Time | 10s |
+| Jam Cooldown | Cooldown to jam system information | Time | 25s |
+| Jam Duration | How long the info system blackout lasts | Time | 15s |
+| Initial Jam Charges | Charges available at start | Number | 3 |
+| Simple Mode Jam Only | Disable admin/cams remote access (jamming only) | Toggle | False |
+| Move With Device | Allow player movement while using hacker device | Toggle | True |
+| Max Battery Seconds | Maximum battery lifespan of hacker device | Time | 10s |
+| Battery Per Download Second | Rate of battery drain when downloading info | Time | 2s |
+| Download Range | Distance required to download info | Multiplier | 1.0x |
 
 ---
 
@@ -386,7 +452,12 @@ The Injector injects targets with random negative or positive status effects, di
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Injection Cooldown | Cooldown between injections | Time | 25s |
-| Starting Injections | Initial injection charges | Number | 3 |
+| Shared Cooldown | Shares cooldown with standard kill button | Toggle | True |
+| Effect Delay | Delay before injected chemicals take effect | Time | 5s |
+| Effect Duration | Duration of the positive or negative boost | Time | 45s |
+| Initial Uses | Darts Injector starts with | Number | 4 |
+| Double Injection Multiplier | Speed/effect multiplier when injecting same player twice | Multiplier | 2.0x |
+| Positive Effects Enabled | Allow injector to roll positive boosts (speed, vision, etc.) | Toggle | True |
 
 ---
 
@@ -405,6 +476,9 @@ The Lawyer is assigned a client (an Impostor or Neutral). The Lawyer wins if the
 | Objection Prevents Same Vote | Whether players are blocked from voting the same way after an objection | Toggle | True |
 | Can See Client Role | Whether the Lawyer knows their client's exact role | Toggle | True |
 | Die on Client Death | Whether the Lawyer perishes when their client dies | Toggle | True |
+| Max Objections | Total objections allowed per game | Number | 1 |
+| Max Objections Per Meeting | Limit of objections allowed in a single meeting | Number | 1 |
+| Killer Client Chance | Probability of client being an Impostor/Killer | Percentage | 50% |
 
 ---
 
@@ -419,7 +493,9 @@ The Shifter starts without a role and must target a player during the round. At 
 | --- | --- | --- | --- |
 | Shift Cooldown | Cooldown to target a player | Time | 25s |
 | Can Shift Neutral Benign | Allow shifting with other Neutral Benign roles | Toggle | False |
-| Shifted Player Becomes | Role assigned to the shifted victim | Enum | Amnesiac |
+| Shifted Player Becomes | Role assigned to the shifted victim | Enum | Crewmate |
+| Steal Modifiers | Copy victim's modifiers in addition to their role | Toggle | False |
+| Wins With Crew | Toggle if Shifter shares crewmate victory | Toggle | True |
 
 ---
 
@@ -432,8 +508,13 @@ The Bounty Hunter is assigned targets. The Bounty Hunter can only kill their ass
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Target Cooldown | Cooldown between target switches | Time | 30s |
-| Target Kill Range | Kill range on assigned target | Multiplier | 1x |
+| Kill Cooldown | Cooldown on the Hunt kill button | Time | 30s |
+| Has Impostor Vision | Grants Impostor vision ranges to Bounty Hunter | Toggle | False |
+| Can Kill In Round One | Allow targeting and killing in the first round | Toggle | True |
+| Show Arrow | Display direction arrow pointing to the target | Toggle | True |
+| Arrow Range | Tracking arrow range (Short/Medium/Long/Infinite) | Enum | Short |
+| Targets to Kill | Total target eliminations required for victory | Number | 3 |
+| Win Mode | Victory trigger configuration (Solo Win / Win with Winners) | Enum | Solo Win |
 
 ---
 
@@ -446,8 +527,10 @@ The Pirate challenges players to Rock-Paper-Scissors duels during meetings. Winn
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Duels to Win | Required wins to achieve victory | Number | 3 |
-| Block Target Voting | Prevent challenged players from voting normally | Toggle | False |
+| Duel Cooldown | Cooldown between starting Pirate duels | Time | 25s |
+| Draw Counts As Win | Tie outcomes count as a Pirate victory | Toggle | True |
+| Cant Duel Same Person Twice | Block Pirate from challenging the same player in consecutive meetings | Toggle | False |
+| Win Mode | Victory condition alignment | Enum | Pirate Wins |
 
 ---
 
@@ -461,7 +544,9 @@ The Pope canonizes players to build their congregation. Once everyone is canoniz
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Canonize Cooldown | Cooldown between canonizations | Time | 25s |
-| Judgement Countdown | Length of the countdown timer | Time | 10s |
+| Max Canonizations | Limit of players Pope can canonize | Number | 15 |
+| Canonize Interactions | Enable target canonization through close proximity | Toggle | True |
+| Judgement Duration | Duration of the Divine Judgement countdown | Time | 45s |
 
 ---
 
@@ -475,7 +560,12 @@ The Vulture must search for and consume dead bodies on the map. Consuming a set 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
 | Bodies to Eat | Required body consumption count | Number | 3 |
-| Scavenge Arrow | Toggle direction arrows pointing to dead bodies | Toggle | True |
+| Eat Cooldown | Cooldown between eating bodies | Time | 17.5s |
+| Can Vent | Allow venting | Toggle | False |
+| Scavenge Enabled | Enable arrow indicators pointing to dead bodies | Toggle | False |
+| Scavenge Cooldown | Cooldown before using scavenge arrow | Time | 30s |
+| Scavenge Duration | How long the scavenge tracking arrow remains visible | Time | 5s |
+| On Lose Becomes | Backup role when win condition is impossible | Enum | Crewmate |
 
 ---
 
@@ -488,8 +578,9 @@ The Doppelganger kills a player and instantly takes on their name, color, and co
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Doppelganger Cooldown | Kill cooldown | Time | 25s |
-| Steal Duration | How long you maintain the stolen appearance | Time | 15s |
+| Kill Cooldown | Cooldown between kills | Time | 25s |
+| Max Steals | Maximum appearance thefts allowed | Number | 0 (Unlimited) |
+| Can Vent | Allow venting | Toggle | True |
 
 ---
 
@@ -502,8 +593,11 @@ The Pelican swallows players whole to trap them in their stomach. Swallowed targ
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Can Eat Through Shields | Toggle if Pelican swallows bypass Medic/Warden/Bodyguard shields | Toggle | False |
-| Can Use Map While Eaten | Toggle if swallowed players can view maps/minigames | Toggle | True |
+| Swallow Cooldown | Cooldown between swallowing targets | Time | 25s |
+| Max Swallowed | Stomach capacity limit | Number | 3 |
+| Can Use Map While Swallowed | Let swallowed victims view maps and minigames | Toggle | False |
+| Can Swallow Through Shields | Allow swallowing to bypass Medic/Warden/Bodyguard shields | Toggle | False |
+| Can Vent | Allow venting | Toggle | False |
 
 ---
 
@@ -516,9 +610,17 @@ The Serial Killer must eliminate all other players to win alone. They can pull o
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Kill from Vent | Enable/disable vent kills | Toggle | True |
-| Escape Usages | Number of auto-exit and manual escape usages after a vent kill | Number | 2 |
-| Kill Cooldown Reduction | Reduce kill cooldown after successful eliminations | Toggle | False |
+| Can Report Bodies | Allow the Serial Killer to report corpses | Toggle | False |
+| Maniac Mode | Increases SK speed when timer runs down | Toggle | True |
+| Maniac Timer | Time limit before Maniac speed activates | Time | 45s |
+| Maniac Cooldown | Reduced kill cooldown while in Maniac mode | Time | 20s |
+| Kill Cooldown Reduction | Decreases cooldown after every successful kill | Toggle | False |
+| Cooldown Reduction Per Kill | Cooldown time deducted per elimination | Time | 2.5s |
+| Minimum Kill Cooldown | Hard lower limit for kill cooldown reductions | Time | 10s |
+| Maniac Timer Reduction Enabled | Decreases Maniac timer duration per kill | Toggle | False |
+| Maniac Timer Reduction | Time limit deducted per elimination | Time | 2.5s |
+| Maniac Timer Limit | Hard lower limit for Maniac timer reductions | Time | 27.5s |
+| Vent Kill Targets | Factions targetable from vents | Enum | Any |
 
 ---
 
@@ -531,10 +633,14 @@ The Shroud marks players with a trap. If another player interacts with the marke
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Trap Duration | Duration of the shroud mark | Time | 15s |
-| Shroud Cooldown | Cooldown before marking again | Time | 25s |
+| Kill Cooldown | Standard close-quarters kill cooldown | Time | 25s |
+| Shroud Cooldown | Cooldown before placing another shroud trap | Time | 30s |
+| Can Vent | Allow venting | Toggle | False |
+| Shared Cooldown | Shroud and standard kill buttons share cooldown | Toggle | True |
 
----### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" />Arcanist
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" />Arcanist
 #### **Neutral Outlier**
 
 The Arcanist draws Tarot cards from their deck, each with a unique effect that changes stats, gives Death Notes, changes roles, or triggers instant death.
@@ -558,9 +664,11 @@ The Infiltrator recruits two sidekicks from opposing teams. While recruits are a
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Shield While Recruits Alive | Toggle protection shield | Toggle | True |
-| Lifelink Death | Toggle if sidekicks die when the Infiltrator dies | Toggle | True |
-| Kill Cooldown | Cooldown for killing (unlocked after recruits die) | Time | 25s |
+| Kill Cooldown | Cooldown for killing (unlocked after recruits die) | Time | 20s |
+| Can Vent | Allow venting | Toggle | True |
+| Shield While Sidekicks Alive | Protect Infiltrator with a shield while recruits survive | Toggle | True |
+| Notify Sidekick Death | Alert Infiltrator when a recruited sidekick dies | Toggle | True |
+| Lifelink Death | Recruits perish instantly when the Infiltrator dies | Toggle | True |
 
 ---
 
@@ -575,10 +683,9 @@ The Child is protected from being killed. They grow older every few seconds. Onc
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Child Amount | How many Child modifiers can be assigned | Number | 1 |
-| Child Chance | Probability of assignment | Percentage | 50% |
-| Adult Age | Target age to reach adulthood | Number | 18 |
-| Growth Interval | Seconds per age increase | Time | 5s |
+| Starting Age | Age the child starts at | Number | 5 |
+| Adult Age | Target age to reach adulthood and lose protection | Number | 18 |
+| Growth Interval | Seconds per age increase | Time | 30s |
 
 ---
 
@@ -591,9 +698,7 @@ The Clueless modifier hides all task locations, task list indicators, and arrow 
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Clueless Amount | How many Clueless modifiers can be assigned | Number | 1 |
-| Clueless Chance | Probability of assignment | Percentage | 50% |
-| Censor Type | Format of task text censorship | Enum | White Bars |
+| Clueless Censor Type | Format of task text censorship (White Bars/Asterisks/Question Marks/Remove) | Enum | Asterisks |
 
 ---
 
@@ -606,8 +711,8 @@ Grants the ability to write a custom Death Note that is displayed to all players
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Death Note Amount | How many players get Death Note | Number | 1 |
-| Death Note Chance | Probability of assignment | Percentage | 50% |
+| Death Note Timer | Duration target has before suffering heart attack | Time | 40s |
+| Death Note Max Uses | Total death note notebook uses | Number | 1 |
 
 ---
 
@@ -620,8 +725,7 @@ Distorts player movement controls, screen visibility, or speed, simulating a dru
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Drunk Amount | How many Drunk modifiers can be assigned | Number | 1 |
-| Drunk Chance | Probability of assignment | Percentage | 50% |
+| Drunk Duration | Number of meetings where movement controls are inverted | Number | 3 |
 
 ---
 
@@ -634,8 +738,10 @@ Triggers negative status effects (blindness, slowness) on players who vote out t
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Spiteful Amount | How many Spiteful modifiers can be assigned | Number | 1 |
-| Spiteful Chance | Probability of assignment | Percentage | 50% |
+| Spiteful Impact | Strength of the debuff applied to voters | Percentage | 35% |
+| Spiteful Effect Type | Buff type applied to voters (Lower Vision/Slowness/Increased Cooldowns) | Enum | Increased Cooldowns |
+| Spiteful Duration Type | How long the voter debuff lasts (Next Rounds/Rest of Game) | Enum | Rest of Game |
+| Spiteful Round Count | Duration in rounds (if next rounds duration type is chosen) | Number | 1 |
 
 ---
 
@@ -648,10 +754,8 @@ Randomizes the owner's kill cooldown between a set minimum and maximum range aft
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Lucky Amount | How many Lucky modifiers can be assigned | Number | 1 |
-| Lucky Chance | Probability of assignment | Percentage | 50% |
 | Min Kill Cooldown | Minimum cooldown boundary | Time | 10s |
-| Max Kill Cooldown | Maximum cooldown boundary | Time | 30s |
+| Max Kill Cooldown | Maximum cooldown boundary | Time | 50s |
 
 ---
 
@@ -664,9 +768,7 @@ A modifier for Neutral Killing roles. When they eliminate a player, the body rot
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Venomous Amount | How many Venomous modifiers can be assigned | Number | 1 |
-| Venomous Chance | Probability of assignment | Percentage | 50% |
-| Time Before Rot | Delay before body disappears | Time | 5s |
+| Time Before Body Rots Away | Delay before body disappears | Time | 5s |
 
 ---
 
@@ -679,6 +781,4 @@ Broadcasts the player's role or actions to the lobby feed, sacrificing anonymity
 
 | Name | Description | Type | Default |
 | --- | --- | --- | --- |
-| Publicity Amount | How many Publicity modifiers can be assigned | Number | 1 |
-| Publicity Chance | Probability of assignment | Percentage | 50% |
-| Show Role on Action | Toggle public feed logs | Toggle | True |
+| Publicity Amount | How many Publicity modifiers can be assigned | Number | 0 (None) |
