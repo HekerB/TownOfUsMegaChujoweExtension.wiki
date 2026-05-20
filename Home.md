@@ -1,784 +1,680 @@
-# Town of Us Mega Chujowe Extension — Roles & Modifiers
+﻿# Town of Us Mega Chujowe Extension â€” Roles & Modifiers
 
 ---
 
 ## Contents
 
-| **Impostor Roles** | **Crewmate Roles** | **Neutral Roles** | **Modifiers** |
-| --- | --- | --- | --- |
-| [Astral](#astral) | [Falcon](#falcon) | [Lawyer](#lawyer) | [Child](#child) |
-| [Speedy](#speedy) | [Sage](#sage) | [Shifter](#shifter) | [Clueless](#clueless) |
-| [Detonator](#detonator) | [Vanisher](#vanisher) | [Bounty Hunter](#bounty-hunter) | [Death Note](#death-note) |
-| [Kamikaze](#kamikaze) | [Vampire Hunter](#vampire-hunter) | [Pirate](#pirate) | [Drunk](#drunk) |
-| [Outlaw](#outlaw) | [President](#president) | [Pope](#pope) | [Spiteful](#spiteful) |
-| [Witch](#witch) | [Bodyguard](#bodyguard) | [Vulture](#vulture) | [Lucky](#lucky) |
-| [Poisoner](#poisoner) | [Gardener](#gardener) | [Doppelganger](#doppelganger) | [Venomous](#venomous) |
-| [RC-XD](#rc-xd) | [Doctor](#doctor) | [Pelican](#pelican) | [Publicity](#publicity) |
-| [Wraith](#wraith) | [Evoker](#evoker) | [Serial Killer](#serial-killer) | |
-| [Charlatan](#charlatan) | [Forestaller](#forestaller) | [Shroud](#shroud) | |
-| [Hacker](#hacker) | [Mirage](#mirage) | [Arcanist](#arcanist) | |
-| [Injector](#injector) | [Portalmaker](#portalmaker) | [Infiltrator](#infiltrator) | |
-| | [Trapper](#trapper) | | |
+| **Crewmate Roles** | | **Impostor Roles** | | **Neutral Roles** | | **Modifiers** | |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Falcon](#falcon) | Investigative | [Astral](#astral) | Concealing | [Lawyer](#lawyer) | Benign | [Child](#child) | Universal |
+| [Sage](#sage) | Investigative | [Speedy](#speedy) | Concealing | [Shifter](#shifter) | Benign | [Clueless](#clueless) | Universal |
+| [Vanisher](#vanisher) | Investigative | [Detonator](#detonator) | Killing | [Bounty Hunter](#bounty-hunter) | Evil | [Drunk](#drunk) | Universal |
+| [Vampire Hunter](#vampire-hunter) | Killing | [Kamikaze](#kamikaze) | Killing | [Pirate](#pirate) | Evil | [Spiteful](#spiteful) | Universal |
+| [President](#president) | Power | [Outlaw](#outlaw) | Killing | [Pope](#pope) | Evil | [Lucky](#lucky) | Impostor |
+| [Bodyguard](#bodyguard) | Protective | [Witch](#witch) | Killing | [Vulture](#vulture) | Evil | [Venomous](#venomous) | Neutral Killing |
+| [Gardener](#gardener) | Protective | [Poisoner](#poisoner) | Power | [Doppelganger](#doppelganger) | Killing | [Death Note](#death-note) | Neutral Killing |
+| [Doctor](#doctor) | Support | [RC-XD](#rc-xd) | Power | [Pelican](#pelican) | Killing | [Publicity](#publicity) | Crewmate |
+| [Evoker](#evoker) | Support | [Wraith](#wraith) | Power | [Serial Killer](#serial-killer) | Killing | | |
+| [Forestaller](#forestaller) | Support | [Charlatan](#charlatan) | Support | [Shroud](#shroud) | Killing | | |
+| [Mirage](#mirage) | Support | [Hacker](#hacker) | Support | [Arcanist](#arcanist) | Outlier | | |
+| [Portalmaker](#portalmaker) | Support | [Injector](#injector) | Support | [Infiltrator](#infiltrator) | Outlier | | |
+| [Trapper](#trapper) | Support | | | | | | |
 
 ---
 
-## Roles
+# Crewmate Roles
 
-## Crewmate Roles
+## Crewmate Investigative
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Falcon_Role_Icon.png" />Falcon
-#### **Crewmate Investigative**
 
-The Falcon is an investigative Crewmate who can mark players to track their movements. Whenever a marked target performs actions or moves through the map, the Falcon receives visual indicators.
+Zoom out the camera to see a wider area for a limited duration. Cannot be used during lights sabotage.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Falcon Cooldown | Cooldown before the zoom can be used again | Time | 25s |
-| Zoom Duration | How long the camera remains zoomed out | Time | 10s |
-| Zoom Distance | Camera zoom multiplier distance | Multiplier | 6.0x |
-| Max Uses | Maximum number of zooms allowed per round | Number | 0 (Unlimited) |
+| Name | Default |
+| --- | --- |
+| Falcon Cooldown | 25s |
+| Zoom Duration | 10s |
+| Zoom Distance | 6.0x |
+| Max Uses | 0 (Unlimited) |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sage_Icon.png" />Sage
-#### **Crewmate Investigative**
 
-The Sage can read vital signs or commune with the deceased to identify alignments. By performing scans at crime scenes or directly on living targets, they can gather clues about the killer.
+Compare the alignments of other players, learning if players are friendly or enemies.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Scan Cooldown | Cooldown between alignment scans | Time | 20s |
-| Max Compares | The maximum number of alignment compares allowed per game | Number | 5 |
+| Name | Default |
+| --- | --- |
+| Scan Cooldown | 20s |
+| Max Compares | 5 |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vanisher_Role_Icon.png" />Vanisher
-#### **Crewmate Investigative**
 
-The Vanisher is a Crewmate Swooper. You can Vanish to turn completely invisible and stealthily observe suspects. Any bad players (Impostors or Neutrals) within your radius receive a subtle warning that a Vanisher is nearby.
+Vanish to turn invisible and observe suspects. Impostor and Neutral roles get an alert when you are close.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Vanish Cooldown | Time before you can vanish again | Time | 25s |
-| Vanish Duration | Time you remain invisible | Time | 10s |
-| Max Uses | Limit on vanishes per round | Number | 0 (Unlimited) |
-| Detection Enabled | Toggle if bad players get a warning circle | Toggle | True |
-| Detection Radius | Size of the warning detection radius | Multiplier | 5.0x |
-| Notification Cooldown | Time between warning notifications | Time | 5s |
+| Name | Default |
+| --- | --- |
+| Vanish Cooldown | 25s |
+| Vanish Duration | 10s |
+| Max Uses | 0 (Unlimited) |
+| Detection Enabled | True |
+| Detection Radius | 5.0x |
+| Notification Cooldown | 5s |
 
 ---
+
+## Crewmate Killing
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/VampireHunter_Role_Icon.png" />Vampire Hunter
-#### **Crewmate Killing**
 
-Armed with stakes, the Vampire Hunter can shoot suspects. If they shoot a Vampire or an Impostor, the target dies. If they shoot an innocent Crewmate, they commit suicide.
+Stakes players. If target is a Vampire, they die. If not, stake is wasted. If no vampires remain, receives a new role.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Stake Cooldown | Cooldown between stake shots | Time | 25s |
-| Max Failed Stakes | Number of failed stakes allowed before self-killing | Number | 5 |
-| Can Self Report | Allow the Hunter to self-report bodies | Toggle | True |
-| Can Stake Round One | Allow staking in the first round | Toggle | False |
-| Self Kill On Failure | Toggle if Hunter dies immediately on a failed stake | Toggle | False |
-| Min Vampires | Minimum number of vampires required for the role to spawn | Number | 2 |
+| Name | Default |
+| --- | --- |
+| Stake Cooldown | 25s |
+| Max Failed Stakes | 5 |
+| Can Self Report | True |
+| Can Stake Round One | False |
+| Self Kill On Failure | False |
+| Min Vampires | 2 |
 
 ---
+
+## Crewmate Power
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/President_Role_Icon.png" />President
-#### **Crewmate Power**
 
-The President has a custom Vote Bank. During meetings, they can choose to **Abstain** to save their votes. Accumulated votes can then be spent all at once in subsequent meetings to force a vote out.
+Abstain from voting to bank votes, then spend them all at once in a future meeting.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Starting Vote Bank | Number of votes in the bank at the start | Number | 2 |
-| Max Vote Bank | Maximum votes that can be stored | Number | 10 |
-| Votes Gained Per Abstain | How many bonus votes are added when abstaining | Number | 1 |
+| Name | Default |
+| --- | --- |
+| Starting Vote Bank | 2 |
+| Max Vote Bank | 10 |
+| Votes Gained Per Abstain | 1 |
 
 ---
 
+## Crewmate Protective
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Bodyguard_Icon.png" />Bodyguard
-#### **Crewmate Protective**
 
-The Bodyguard can shield a target player. If that player is attacked, the Bodyguard instantly teleports to them, kills the attacker, but perishes in the process.
+Shield a player. When they're attacked, teleport to them and eliminate the attacker â€” but you die too.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Dies After Kill | Toggle whether the bodyguard dies after protecting a target | Toggle | True |
-| Only Target Attacker | Shield only targets attacks from enemies | Toggle | True |
-| Show Backlash Arrow | Show direction indicator arrow towards the attacker | Toggle | True |
-| Green Name On Attacker | Attacker name appears green for the bodyguard | Toggle | True |
-| Backlash Window | Duration of the backlash arrow tracking | Time | 10s |
-| Kill Window | Timeframe during which bodyguard can eliminate the threat | Time | 8s |
+| Name | Default |
+| --- | --- |
+| Dies After Kill | True |
+| Only Target Attacker | True |
+| Show Backlash Arrow | True |
+| Green Name On Attacker | True |
+| Backlash Window | 10s |
+| Kill Window | 8s |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Gardener_Role_Icon.png" />Gardener
-#### **Crewmate Protective**
 
-The Gardener plants protective garden zones on the map. Any player standing inside the garden is fully protected from attacks. If an attack is blocked, the Gardener receives an anonymous notification.
+Plant protective garden zones that shield all players inside from attacks. Receives anonymous alerts when an attack is blocked.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Garden Cooldown | Cooldown between planting gardens | Time | 20s |
-| Max Gardens | Maximum number of active gardens allowed | Number | 5 |
-| Garden size | Radius of the planted garden zone | Multiplier | 0.25x |
-| Gardens Removed After Round | Gardens disappear after a meeting ends | Toggle | True |
-| Get Uses From Tasks | Earn additional garden uses by completing tasks | Toggle | False |
-| Garden Feedback | Notify the Gardener when a kill is blocked | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Garden Cooldown | 20s |
+| Max Gardens | 5 |
+| Garden Size | 0.25x |
+| Gardens Removed After Round | True |
+| Get Uses From Tasks | False |
+| Garden Feedback | True |
 
 ---
 
+## Crewmate Support
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doctor_Role_Icon.png" />Doctor
-#### **Crewmate Support**
 
-The Doctor can inject chemicals into players. After a short delay, the target receives a random beneficial boost: a speed increase, a permanent shield, or enhanced vision.
+Inject players with beneficial chemicals. After a short delay, they receive a random positive effect like a permanent shield, speed boost, or enhanced vision.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Injection Cooldown | Cooldown before injecting another target | Time | 30s |
-| Effect Delay | Time before the chemical effect activates | Time | 3s |
-| Effect Duration | Duration of the boost effect | Time | 30s |
-| Initial Uses | Number of chemical darts Doctor starts with | Number | 3 |
-| Can Give Negative Effects | Toggle chance for injection to cause side-effects | Toggle | False |
-| Doctor Sees Shield | Doctor can see active shield visuals | Toggle | True |
-| Target Sees Shield | Target player can see their own shield visuals | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Injection Cooldown | 30s |
+| Effect Delay | 3s |
+| Effect Duration | 30s |
+| Initial Uses | 3 |
+| Can Give Negative Effects | False |
+| Doctor Sees Shield | True |
+| Target Sees Shield | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Evoker_Role_Icon.png" />Evoker
-#### **Crewmate Support**
 
-The Evoker casts a verification circle on players during meetings. If a player is verified, their true role is revealed to the Evoker.
+Activate Blind to flash all killing roles â€” they cannot use abilities and can only see themselves.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Blind Duration | How long the blindness flash lasts on killers | Time | 8s |
-| Blind Cooldown | Cooldown between blind casts | Time | 37.5s |
-| Crew Killers Blinded | Toggle if Crewmate killers (like VH) are blinded too | Toggle | False |
-| Cant Verify | Disable meeting verification, making it a pure utility role | Toggle | False |
+| Name | Default |
+| --- | --- |
+| Blind Duration | 8s |
+| Blind Cooldown | 37.5s |
+| Crew Killers Blinded | False |
+| Cant Verify | False |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Forestaller_Role_Icon.png" />Forestaller
-#### **Crewmate Support**
 
-The Forestaller has the unique ability to delay meetings or prevent reports for a short duration, buying the Crew more time to complete tasks or escape danger.
+Complete all tasks to disable sabotages while alive. Revealed in meetings after completing all tasks.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Extra Short Tasks | Number of short tasks assigned to Forestaller | Number | 1 |
-| Extra Long Tasks | Number of long tasks assigned to Forestaller | Number | 1 |
+| Name | Default |
+| --- | --- |
+| Extra Short Tasks | 1 |
+| Extra Long Tasks | 1 |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Mirage_Role_Icon.png" />Mirage
-#### **Crewmate Support**
 
-The Mirage places a decoy clone of themselves or a random player. If anyone interacts with the decoy, it vanishes instantly and both the Mirage and the interacting player receive notifications.
+Place a decoy clone. If anyone interacts with it, it vanishes and both sides are notified.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Decoy Cooldown | Time between placing decoys | Time | 25s |
-| Initial Uses | Total number of decoys available (0 is unlimited) | Number | 0 (Unlimited) |
-| Reveal Interactor Role | Decoy trigger reveals the role of whoever popped it | Toggle | False |
-| Arrow Time | How long the tracking arrow stays active after decoy pops | Time | 6s |
+| Name | Default |
+| --- | --- |
+| Decoy Cooldown | 25s |
+| Initial Uses | 0 (Unlimited) |
+| Reveal Interactor Role | False |
+| Arrow Time | 6s |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/PortalMaker.png" />Portalmaker
-#### **Crewmate Support**
 
-The Portalmaker is a Crewmate that can place two portals on the map. Press Place Portal to start a channel; the portal is placed where you stood when you clicked. Once both portals are placed, any player (including the Portalmaker) can use them to teleport between the two locations.
+Link two points on the map with portals that any Crewmate can use to travel quickly.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Portal Cooldown | Cooldown to deploy a portal | Time | 15s |
-| Teleport Cooldown | Cooldown before using a portal again | Time | 20s |
-| Placement Delay | Channeling duration when deploying a portal | Time | 5s |
-| Portal Uses | Number of portal sets available | Number | 2 |
+| Name | Default |
+| --- | --- |
+| Portal Cooldown | 15s |
+| Teleport Cooldown | 20s |
+| Placement Delay | 5s |
+| Portal Uses | 2 |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Trapper_Role_Icon.png" />Trapper
-#### **Crewmate Support**
 
-The Trapper places traps on vents. If an Impostor or Neutral uses a trapped vent, they are immobilized inside the vent and the Trapper is notified of the room where it occurred.
+Place traps on vents that immobilize players who use them. Get notifications when traps are triggered.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Trap Cooldown | Cooldown between trap deployments | Time | 25s |
-| Max Traps | Limit of traps active simultaneously | Number | 3 |
-| Trap Targets | Which factions can trigger the trap | Enum | Impostors and Neutrals |
-| Arrow Target | What the tracking arrow points to (Vent / Person) | Enum | Vent |
-| Trap Duration | How long the target remains immobilized | Time | 4s |
-| Arrow Duration | How long the warning arrow is shown to the Trapper | Time | 4.5s |
-| Trap Rounds Last | Number of rounds a vent trap remains active | Number | 3 |
+| Name | Default |
+| --- | --- |
+| Trap Cooldown | 25s |
+| Max Traps | 3 |
+| Trap Targets | Impostors and Neutrals |
+| Arrow Target | Vent |
+| Trap Duration | 4s |
+| Arrow Duration | 4.5s |
+| Trap Rounds Last | 3 |
 
 ---
 
-## Impostor Roles
+# Impostor Roles
+
+## Impostor Concealing
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Astral_Role_Icon.png" />Astral
-#### **Impostor Concealing**
 
-The Astral Impostor can project themselves into an astral form to roam the map freely and perform actions remotely while their physical body remains hidden.
+Phase through walls. Teleport back after a delay. You must eliminate a target while phased to survive!
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Astral Cooldown | Cooldown before projecting | Time | 30s |
-| Astral Duration | How long you can remain in astral form | Time | 15s |
-| Teleport Invisibility Enabled | Turns invisible briefly after teleporting back to physical form | Toggle | True |
-| Teleport Invisibility Duration | Duration of the physical form invisibility | Time | 5s |
-| Die If No Kill During Phase | Dying if phase expires without achieving a kill | Toggle | True |
-| Can Vent | Allow venting | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Phase Cooldown | 30s |
+| Phase Duration | 15s |
+| Teleport Invisibility Enabled | True |
+| Teleport Invisibility Duration | 5s |
+| Die If No Kill During Phase | True |
+| Can Vent | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Speedy_Role_Icon.png" />Speedy
-#### **Impostor Concealing**
 
-The Speedy Impostor can activate a temporary adrenaline surge, dramatically increasing their movement speed to pull off quick kills and escape.
+Activate a temporary speed boost to pull off quick kills and escape.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Boost Multiplier | Speed increase factor | Multiplier | 2.0x |
-| Boost Duration | How long the speed boost lasts | Time | 10s |
-| Boost Cooldown | Time before boosting again | Time | 20s |
-| Can Vent | Allow venting | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Boost Cooldown | 20s |
+| Boost Duration | 10s |
+| Boost Multiplier | 2.0x |
+| Can Vent | True |
 
 ---
 
+## Impostor Killing
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" />Detonator
-#### **Impostor Killing**
 
-The Detonator attaches C4 charges to players. Once attached, they can detonate all active charges from a distance, killing the targets.
+Attach a C4 bomb to a player. Detonate it manually to eliminate the target and anyone nearby.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Attach Cooldown | Cooldown to plant C4 on a victim | Time | 25s |
-| Detonation Range | Distance from which bombs can be triggered | Multiplier | 0.2x |
-| Max Kills | Maximum kills from a single detonation | Number | 3 |
-| Can Vent | Allow venting | Toggle | True |
-| Manual Detonate Delay | Delay before detonation button becomes clickable after plant | Time | 10s |
-| Attach Duration | Required close-proximity range to plant C4 | Time | 1.0s |
+| Name | Default |
+| --- | --- |
+| Manual Detonate Delay | 10s |
+| Attach Duration | 1.0s |
+| Detonation Radius | 0.2x |
+| Max Kills | 3 |
+| Can Vent | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Kamikaze_Role_Icon.png" />Kamikaze
-#### **Impostor Killing**
 
-The Kamikaze Impostor can self-destruct, creating a massive explosion that kills themselves and all players in their immediate vicinity.
+Detonate yourself to kill all nearby players. You die in the process.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Explosion Radius | Distance affected by the suicide blast | Multiplier | 0.2x |
-| Max Kills | Limit on players eliminated in the blast | Number | 3 |
-| Show Radius Indicator | Display a circle showing the blast area | Toggle | True |
-| Can Suicide First Round | Allow detonation in the first round | Toggle | False |
-| Can Vent | Allow venting | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Explosion Radius | 0.2x |
+| Max Kills | 3 |
+| Show Radius Indicator | True |
+| Can Suicide First Round | False |
+| Can Vent | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Outlaw_Role_Icon.png" />Outlaw
-#### **Impostor Killing**
 
-The Outlaw is a sniper Impostor who can shoot targets from long range, bypassing physical walls and obstacles.
+After killing, you have a short window to kill additional players without cooldown.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Kill Cooldown | Cooldown between sniper shots | Time | 25s |
-| Double Kill Window | Time window after a kill during which cooldown is reduced | Time | 3s |
-| Bonus Kills | Extra bullets loaded per reload | Number | 1 |
+| Name | Default |
+| --- | --- |
+| Kill Cooldown | 25s |
+| Double Kill Window | 3s |
+| Bonus Kills | 1 |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Witch_Role_Icon.png" />Witch
-#### **Impostor Killing**
 
-The Witch curses players during the round. When a meeting starts, all cursed players perish instantly.
+Cast spells on players. Spellbound players die after a configured number of meetings. If the Witch dies, all spellbound players survive.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Hex Cooldown | Cooldown to curse a target | Time | 32.5s |
-| Additional Cooldown | Extra cooldown added per hex cast | Time | 2.5s |
-| Spell Casting Duration | Delay required to hex a victim | Time | 2s |
-| Meetings Until Death | Meetings survival limit for spellbound victims | Number | 1 |
-| Can Spell First Round | Allow hexing in the first round | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Hex Cooldown | 32.5s |
+| Additional Cooldown | 2.5s |
+| Spell Casting Duration | 2s |
+| Meetings Until Death | 1 |
+| Can Spell First Round | True |
 
 ---
 
+## Impostor Power
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Poisoner_Icon.png" />Poisoner
-#### **Impostor Power**
 
-The Poisoner poisons targets. Victims do not die immediately; instead, they are poisoned and die after a configurable delay, allowing the Poisoner to create alibis.
+Poison players on contact (delayed death) or use Vine to remotely kill the nearest player in range.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Poison Cooldown | Cooldown to apply contact poison | Time | 25s |
-| Vine Cooldown | Cooldown for remote vine poison kills | Time | 30s |
-| Can Vent | Allow venting | Toggle | True |
-| Poison Duration | Delay before contact poison kills victim | Time | 5s |
-| Vine Duration | Delay before vine poison kills victim | Time | 3s |
-| Vine Range | Distance for the remote vine attack | Multiplier | 5.0x |
+| Name | Default |
+| --- | --- |
+| Poison Cooldown | 25s |
+| Vine Cooldown | 30s |
+| Can Vent | True |
+| Poison Duration | 5s |
+| Vine Duration | 3s |
+| Vine Range | 5.0x |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/RC-XD_Icon.png" />RC-XD
-#### **Impostor Power**
 
-The RC-XD Impostor deploys a remote-controlled explosive toy car. They drive the car around the map and detonate it near targets to eliminate them. Driving sounds are ripped directly from Sidemen videos.
+Deploy a remote-controlled explosive car. Drive it with arrow keys and detonate near enemies. Sounds ripped from Sidemen videos.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Deploy Cooldown | Cooldown to release the car | Time | 30s |
-| RC-XD Battery | Operating duration of the car | Time | 10s |
-| Explosion Range | Blast radius of the RC car | Multiplier | 0.2x |
-| Max Kills | Maximum kills from one car explosion | Number | 3 |
-| Max Speed | Driving speed multiplier of the car | Multiplier | 4.5x |
-| Allow Early Detonation | Let the player detonate manually before battery drains | Toggle | True |
-| Can Use In First Round | Allow deploying in the first round | Toggle | False |
-| Can Vent | Allow venting | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Max Deploys | 3 |
+| Drive Time | 10s |
+| Explosion Range | 0.2x |
+| Max Kills | 3 |
+| Max Speed | 4.5x |
+| Allow Early Detonation | True |
+| Can Use In First Round | False |
+| Can Vent | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Wraith_Role_Icon.png" />Wraith
-#### **Impostor Power**
 
-The Wraith can enter a ghost-like phase, allowing them to pass through solid walls, closed doors, and turn invisible for a brief period.
+Dash for a speed boost. Place a Lantern to teleport back to it and briefly turn invisible.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Dash Cooldown | Cooldown for the speed dash | Time | 30s |
-| Lantern Cooldown | Cooldown before deploying another teleport lantern | Time | 20s |
-| Can Use Lantern | Enable/disable lantern teleportation | Toggle | True |
-| Can Vent | Allow venting | Toggle | True |
-| Dash Duration | How long the speed dash lasts | Time | 3.5s |
-| Lantern Duration | Lifespan of the deployed lantern | Time | 10s |
-| Invisible Duration | How long the Wraith remains invisible after teleport | Time | 3.1s |
+| Name | Default |
+| --- | --- |
+| Dash Cooldown | 30s |
+| Lantern Cooldown | 20s |
+| Can Use Lantern | True |
+| Can Vent | True |
+| Dash Duration | 3.5s |
+| Lantern Duration | 10s |
+| Invisible Duration | 3.1s |
 
 ---
 
+## Impostor Support
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Charlatan_Role_Icon.png" />Charlatan
-#### **Impostor Support**
 
-The Charlatan can swap the names and colors of two players during the round, creating confusion and misdirection for the crew.
+Deceive to report your own kills from any distance. Conceal to reduce the report range of nearby bodies.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Swap Cooldown | Cooldown to perform appearance swap | Time | 10s |
-| Max Swaps | Limit of swaps allowed per round | Number | 0 (Unlimited) |
-| Swap Duration | Duration of the name/color swap | Time | 2.5s |
-| Reset Cooldowns Together | Resets both kill and swap cooldowns at the same time | Toggle | True |
-| Deceive Enabled | Enables the Charlatan's deception ability | Toggle | True |
-| Deceive Base Duration | How long deception effects remain active | Time | 15s |
-| Deceive Duration Per Kill | Adds extra deception duration per successful kill | Time | 2.5s |
+| Name | Default |
+| --- | --- |
+| Conceal Cooldown | 10s |
+| Conceal Uses | 0 (Unlimited) |
+| Conceal Delay | 2.5s |
+| Reset Cooldowns Together | True |
+| Deceive Enabled | True |
+| Deceive Base Duration | 15s |
+| Deceive Duration Per Kill | 2.5s |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Hacker_Role.png" />Hacker
-#### **Impostor Support**
 
-The Hacker has remote access to map vitals and admin systems, allowing them to monitor player coordinates and statuses at any time.
+Download info from Admin/Cams/Vitals to charge a portable device. Jam disrupts info systems. Gain jam charges from kills.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Jam Cooldown | Cooldown to jam system information | Time | 25s |
-| Jam Duration | How long the info system blackout lasts | Time | 15s |
-| Initial Jam Charges | Charges available at start | Number | 3 |
-| Simple Mode Jam Only | Disable admin/cams remote access (jamming only) | Toggle | False |
-| Move With Device | Allow player movement while using hacker device | Toggle | True |
-| Max Battery Seconds | Maximum battery lifespan of hacker device | Time | 10s |
-| Battery Per Download Second | Rate of battery drain when downloading info | Time | 2s |
-| Download Range | Distance required to download info | Multiplier | 1.0x |
+| Name | Default |
+| --- | --- |
+| Jam Cooldown | 25s |
+| Jam Duration | 15s |
+| Initial Jam Charges | 3 |
+| Simple Mode (Jam Only) | False |
+| Move With Device | True |
+| Max Battery Seconds | 10s |
+| Battery Per Download Second | 2s |
+| Download Range | 1.0x |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Injector_Role_Icon.png" />Injector
-#### **Impostor Support**
 
-The Injector injects targets with random negative or positive status effects, disrupting their controls, speed, or vision.
+Inject players with a random effect (negative or positive) after a delay. Starts with limited uses, gains more from kills.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Injection Cooldown | Cooldown between injections | Time | 25s |
-| Shared Cooldown | Shares cooldown with standard kill button | Toggle | True |
-| Effect Delay | Delay before injected chemicals take effect | Time | 5s |
-| Effect Duration | Duration of the positive or negative boost | Time | 45s |
-| Initial Uses | Darts Injector starts with | Number | 4 |
-| Double Injection Multiplier | Speed/effect multiplier when injecting same player twice | Multiplier | 2.0x |
-| Positive Effects Enabled | Allow injector to roll positive boosts (speed, vision, etc.) | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Injection Cooldown | 25s |
+| Shared Cooldown | True |
+| Effect Delay | 5s |
+| Effect Duration | 45s |
+| Initial Uses | 4 |
+| Double Injection Multiplier | 2.0x |
+| Positive Effects Enabled | True |
 
 ---
 
-## Neutral Roles
+# Neutral Roles
+
+## Neutral Benign
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lawyer_Role_Icon.png" />Lawyer
-#### **Neutral Benign**
 
-The Lawyer is assigned a client (an Impostor or Neutral). The Lawyer wins if their client survives and wins the game. If the client gets voted out, the Lawyer loses. The Lawyer can use an **Objection** during meetings to clear votes from their client and force players to vote again.
+Win by keeping your assigned client from being voted out. Object to votes during meetings.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Win Mode | How the Lawyer wins (Win with Client / Steal Win) | Enum | Win with Client |
-| Objection Prevents Same Vote | Whether players are blocked from voting the same way after an objection | Toggle | True |
-| Can See Client Role | Whether the Lawyer knows their client's exact role | Toggle | True |
-| Die on Client Death | Whether the Lawyer perishes when their client dies | Toggle | True |
-| Max Objections | Total objections allowed per game | Number | 1 |
-| Max Objections Per Meeting | Limit of objections allowed in a single meeting | Number | 1 |
-| Killer Client Chance | Probability of client being an Impostor/Killer | Percentage | 50% |
+| Name | Default |
+| --- | --- |
+| Win Mode | Win with Client |
+| Objection Prevents Same Vote | True |
+| Can See Client Role | True |
+| Die on Client Death | True |
+| Max Objections | 1 |
+| Max Objections Per Meeting | 1 |
+| Killer Client Chance | 50% |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shifter_Role_Icon.png" />Shifter
-#### **Neutral Benign**
 
-The Shifter starts without a role and must target a player during the round. At the next meeting, they steal the target's role. If the Shifter attempts to steal a non-Crewmate role (Impostor/Neutral), they commit suicide.
+Steal another player's role at the next meeting. Attempting to steal a non-Crewmate role kills you.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Shift Cooldown | Cooldown to target a player | Time | 25s |
-| Can Shift Neutral Benign | Allow shifting with other Neutral Benign roles | Toggle | False |
-| Shifted Player Becomes | Role assigned to the shifted victim | Enum | Crewmate |
-| Steal Modifiers | Copy victim's modifiers in addition to their role | Toggle | False |
-| Wins With Crew | Toggle if Shifter shares crewmate victory | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Shift Cooldown | 25s |
+| Can Shift Neutral Benign | False |
+| Shifted Player Becomes | Crewmate |
+| Steal Modifiers | False |
+| Wins With Crew | True |
 
 ---
 
+## Neutral Evil
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/BountyHunter_Role_Icon.png" />Bounty Hunter
-#### **Neutral Evil**
 
-The Bounty Hunter is assigned targets. The Bounty Hunter can only kill their assigned targets. They must eliminate all targets to win the game.
+Hunt assigned targets. Can only kill assigned targets. Eliminate all targets to win.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Kill Cooldown | Cooldown on the Hunt kill button | Time | 30s |
-| Has Impostor Vision | Grants Impostor vision ranges to Bounty Hunter | Toggle | False |
-| Can Kill In Round One | Allow targeting and killing in the first round | Toggle | True |
-| Show Arrow | Display direction arrow pointing to the target | Toggle | True |
-| Arrow Range | Tracking arrow range (Short/Medium/Long/Infinite) | Enum | Short |
-| Targets to Kill | Total target eliminations required for victory | Number | 3 |
-| Win Mode | Victory trigger configuration (Solo Win / Win with Winners) | Enum | Solo Win |
+| Name | Default |
+| --- | --- |
+| Kill Cooldown | 30s |
+| Has Impostor Vision | False |
+| Can Kill In Round One | True |
+| Show Arrow | True |
+| Arrow Range | Short |
+| Targets to Kill | 3 |
+| Win Mode | Solo Win |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pirate_Role_Icon.png" />Pirate
-#### **Neutral Evil**
 
-The Pirate challenges players to Rock-Paper-Scissors duels during meetings. Winning a configured number of duels wins them the game.
+Challenge players to Rock-Paper-Scissors duels during meetings. Win enough duels to win.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Duel Cooldown | Cooldown between starting Pirate duels | Time | 25s |
-| Draw Counts As Win | Tie outcomes count as a Pirate victory | Toggle | True |
-| Cant Duel Same Person Twice | Block Pirate from challenging the same player in consecutive meetings | Toggle | False |
-| Win Mode | Victory condition alignment | Enum | Pirate Wins |
+| Name | Default |
+| --- | --- |
+| Duel Cooldown | 25s |
+| Draw Counts As Win | True |
+| Cant Duel Same Person Twice | False |
+| Win Mode | Pirate Wins |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pope_Role_Icon.png" />Pope
-#### **Neutral Evil**
 
-The Pope canonizes players to build their congregation. Once everyone is canonized, they trigger **Divine Judgement**, starting a countdown. If it reaches zero, everyone dies and the Pope wins.
+Canonize all living players, then trigger Divine Judgement â€” a countdown that kills everyone if it reaches zero.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Canonize Cooldown | Cooldown between canonizations | Time | 25s |
-| Max Canonizations | Limit of players Pope can canonize | Number | 15 |
-| Canonize Interactions | Enable target canonization through close proximity | Toggle | True |
-| Judgement Duration | Duration of the Divine Judgement countdown | Time | 45s |
+| Name | Default |
+| --- | --- |
+| Canonize Cooldown | 25s |
+| Max Canonizations | 15 |
+| Canonize Interactions | True |
+| Judgement Duration | 45s |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vulture_Icon.png" />Vulture
-#### **Neutral Evil**
 
-The Vulture must search for and consume dead bodies on the map. Consuming a set number of bodies wins the game.
+Eat dead bodies to win. Optionally use Scavenge for arrows to corpses. If win condition becomes impossible, become a configured role.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Bodies to Eat | Required body consumption count | Number | 3 |
-| Eat Cooldown | Cooldown between eating bodies | Time | 17.5s |
-| Can Vent | Allow venting | Toggle | False |
-| Scavenge Enabled | Enable arrow indicators pointing to dead bodies | Toggle | False |
-| Scavenge Cooldown | Cooldown before using scavenge arrow | Time | 30s |
-| Scavenge Duration | How long the scavenge tracking arrow remains visible | Time | 5s |
-| On Lose Becomes | Backup role when win condition is impossible | Enum | Crewmate |
+| Name | Default |
+| --- | --- |
+| Bodies to Eat | 3 |
+| Eat Cooldown | 17.5s |
+| Can Vent | False |
+| Scavenge Enabled | False |
+| Scavenge Cooldown | 30s |
+| Scavenge Duration | 5s |
+| On Lose Becomes | Crewmate |
 
 ---
 
+## Neutral Killing
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doppelganger_Icon.png" />Doppelganger
-#### **Neutral Killing**
 
-The Doppelganger kills a player and instantly takes on their name, color, and cosmetics until the next meeting, leaving the body behind.
+Kill players to steal their appearance until the next meeting.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Kill Cooldown | Cooldown between kills | Time | 25s |
-| Max Steals | Maximum appearance thefts allowed | Number | 0 (Unlimited) |
-| Can Vent | Allow venting | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Kill Cooldown | 25s |
+| Max Steals | 0 (Unlimited) |
+| Can Vent | True |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pelican_Role_Icon.png" />Pelican
-#### **Neutral Killing**
 
-The Pelican swallows players whole to trap them in their stomach. Swallowed targets are digested when a meeting is called. If the Pelican dies, swallowed players are released safely.
+Swallow players to trap them in your stomach. They're digested when a meeting is called. If you die, they escape.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Swallow Cooldown | Cooldown between swallowing targets | Time | 25s |
-| Max Swallowed | Stomach capacity limit | Number | 3 |
-| Can Use Map While Swallowed | Let swallowed victims view maps and minigames | Toggle | False |
-| Can Swallow Through Shields | Allow swallowing to bypass Medic/Warden/Bodyguard shields | Toggle | False |
-| Can Vent | Allow venting | Toggle | False |
+| Name | Default |
+| --- | --- |
+| Swallow Cooldown | 25s |
+| Max Swallowed | 3 |
+| Can Use Map While Swallowed | False |
+| Can Swallow Through Shields | False |
+| Can Vent | False |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/SerialKiller_Role_Icon.png" />Serial Killer
-#### **Neutral Killing**
 
-The Serial Killer must eliminate all other players to win alone. They can pull off vent kills, though this restricts their venting ability afterwards.
+Kill everyone to win alone. Can optionally kill players in vents.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Can Report Bodies | Allow the Serial Killer to report corpses | Toggle | False |
-| Maniac Mode | Increases SK speed when timer runs down | Toggle | True |
-| Maniac Timer | Time limit before Maniac speed activates | Time | 45s |
-| Maniac Cooldown | Reduced kill cooldown while in Maniac mode | Time | 20s |
-| Kill Cooldown Reduction | Decreases cooldown after every successful kill | Toggle | False |
-| Cooldown Reduction Per Kill | Cooldown time deducted per elimination | Time | 2.5s |
-| Minimum Kill Cooldown | Hard lower limit for kill cooldown reductions | Time | 10s |
-| Maniac Timer Reduction Enabled | Decreases Maniac timer duration per kill | Toggle | False |
-| Maniac Timer Reduction | Time limit deducted per elimination | Time | 2.5s |
-| Maniac Timer Limit | Hard lower limit for Maniac timer reductions | Time | 27.5s |
-| Vent Kill Targets | Factions targetable from vents | Enum | Any |
+| Name | Default |
+| --- | --- |
+| Can Report Bodies | False |
+| Maniac Mode | True |
+| Maniac Timer | 45s |
+| Maniac Cooldown | 20s |
+| Kill Cooldown Reduction | False |
+| Cooldown Reduction Per Kill | 2.5s |
+| Minimum Kill Cooldown | 10s |
+| Maniac Timer Reduction | False |
+| Maniac Timer Reduction Per Kill | 2.5s |
+| Maniac Timer Limit | 27.5s |
+| Vent Kill Targets | Any |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" />Shroud
-#### **Neutral Killing**
 
-The Shroud marks players with a trap. If another player interacts with the marked victim, they die. If no one interacts, the marked player dies when the meeting starts.
+Mark a player with a deadly trap. Anyone who interacts with them dies. If no one does, the marked player dies at the meeting.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Kill Cooldown | Standard close-quarters kill cooldown | Time | 25s |
-| Shroud Cooldown | Cooldown before placing another shroud trap | Time | 30s |
-| Can Vent | Allow venting | Toggle | False |
-| Shared Cooldown | Shroud and standard kill buttons share cooldown | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Kill Cooldown | 25s |
+| Shroud Cooldown | 30s |
+| Can Vent | False |
+| Shared Cooldown | True |
 
 ---
 
+## Neutral Outlier
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" />Arcanist
-#### **Neutral Outlier**
 
-The Arcanist draws Tarot cards from their deck, each with a unique effect that changes stats, gives Death Notes, changes roles, or triggers instant death.
+Draw Tarot cards from your deck, each with a unique effect. Effects can alter stats, grant Death Notes, change your role, or kill you.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Card Cooldown | Cooldown between card draws | Time | 30s |
-| Deck Size | Total cards in the deck | Number | 10 |
-| Allow Duplicate Roles | Allow duplicate roles from high priestess card | Toggle | False |
+| Name | Default |
+| --- | --- |
+| Card Cooldown | 30s |
+| Deck Size | 10 |
+| Allow Duplicate Roles | False |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Jackal_Role_Icon.png" />Infiltrator
-#### **Neutral Outlier**
 
-The Infiltrator recruits two sidekicks from opposing teams. While recruits are alive, the Infiltrator is protected by a silent shield. The Infiltrator can only kill after all sidekicks have died. If the Infiltrator dies, all sidekicks perish via Lifelink.
+Recruit two players from opposite teams. Protected by a silent shield while recruits are alive. If you die, recruits perish via Lifelink.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Kill Cooldown | Cooldown for killing (unlocked after recruits die) | Time | 20s |
-| Can Vent | Allow venting | Toggle | True |
-| Shield While Sidekicks Alive | Protect Infiltrator with a shield while recruits survive | Toggle | True |
-| Notify Sidekick Death | Alert Infiltrator when a recruited sidekick dies | Toggle | True |
-| Lifelink Death | Recruits perish instantly when the Infiltrator dies | Toggle | True |
+| Name | Default |
+| --- | --- |
+| Kill Cooldown | 20s |
+| Can Vent | True |
+| Shield While Sidekicks Alive | True |
+| Notify Sidekick Death | True |
+| Lifelink Death | True |
 
 ---
 
-## Modifiers
+# Modifiers
+
+## Universal Modifiers
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Child_Modifier_Icon.png" />Child
-#### **Universal Modifier**
 
-The Child is protected from being killed. They grow older every few seconds. Once they reach adulthood, they lose their protection.
+While underage, you cannot be killed. You age over time. Once adult, you lose protection.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Starting Age | Age the child starts at | Number | 5 |
-| Adult Age | Target age to reach adulthood and lose protection | Number | 18 |
-| Growth Interval | Seconds per age increase | Time | 30s |
+| Name | Default |
+| --- | --- |
+| Starting Age | 5 |
+| Adult Age | 18 |
+| Growth Interval | 30s |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Clueless_Modifier_Icon.png" />Clueless
-#### **Universal Modifier**
 
-The Clueless modifier hides all task locations, task list indicators, and arrow guidance from the affected player.
+Removes all task guidance (task list, arrows, map locations). Tasks still work normally.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Clueless Censor Type | Format of task text censorship (White Bars/Asterisks/Question Marks/Remove) | Enum | Asterisks |
-
----
-
-### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Death_Note_Icon.png" />Death Note
-#### **Neutral Killing Modifier**
-
-Grants the ability to write a custom Death Note that is displayed to all players when the victim's body is reported.
-
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Death Note Timer | Duration target has before suffering heart attack | Time | 40s |
-| Death Note Max Uses | Total death note notebook uses | Number | 1 |
+| Name | Default |
+| --- | --- |
+| Censor Type | Asterisks |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Drunk_Modifier_Icon.png" />Drunk
-#### **Universal Modifier**
 
-Distorts player movement controls, screen visibility, or speed, simulating a drunken state.
+Movement controls are inverted for a set number of meetings.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Drunk Duration | Number of meetings where movement controls are inverted | Number | 3 |
+| Name | Default |
+| --- | --- |
+| Drunk Duration | 3 meetings |
 
 ---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Spiteful_Modifier_Icon.png" />Spiteful
-#### **Universal Modifier**
 
-Triggers negative status effects (blindness, slowness) on players who vote out the modifier owner during meetings.
+When voted out, everyone who voted for you receives a negative effect.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Spiteful Impact | Strength of the debuff applied to voters | Percentage | 35% |
-| Spiteful Effect Type | Buff type applied to voters (Lower Vision/Slowness/Increased Cooldowns) | Enum | Increased Cooldowns |
-| Spiteful Duration Type | How long the voter debuff lasts (Next Rounds/Rest of Game) | Enum | Rest of Game |
-| Spiteful Round Count | Duration in rounds (if next rounds duration type is chosen) | Number | 1 |
+| Name | Default |
+| --- | --- |
+| Impact | 35% |
+| Effect Type | Increased Cooldowns |
+| Duration Type | Rest of Game |
+| Round Count | 1 |
 
 ---
+
+## Impostor Modifiers
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lucky_Modifier_Icon.png" />Lucky
-#### **Impostor Modifier**
 
-Randomizes the owner's kill cooldown between a set minimum and maximum range after each kill.
+After each kill, your kill cooldown is randomized between a configured min and max.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Min Kill Cooldown | Minimum cooldown boundary | Time | 10s |
-| Max Kill Cooldown | Maximum cooldown boundary | Time | 50s |
+| Name | Default |
+| --- | --- |
+| Min Kill Cooldown | 10s |
+| Max Kill Cooldown | 50s |
 
 ---
+
+## Neutral Killing Modifiers
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Venomous_Modifier_Icon.png" />Venomous
-#### **Universal Modifier**
 
-A modifier for Neutral Killing roles. When they eliminate a player, the body rots away, preventing reporting.
+When you kill a player, their body rots away, preventing it from being reported.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Time Before Body Rots Away | Delay before body disappears | Time | 5s |
+| Name | Default |
+| --- | --- |
+| Time Before Body Rots | 5s |
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Death_Note_Icon.png" />Death Note
+
+Find a notebook near a vent. Write a player's name to curse them with a delayed heart attack death.
+
+| Name | Default |
+| --- | --- |
+| Death Note Timer | 40s |
+| Max Uses | 1 |
+
+---
+
+## Crewmate Modifiers
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Publicity_Modifier_Icon.png" />Publicity
-#### **Crewmate Modifier**
 
-Broadcasts the player's role or actions to the lobby feed, sacrificing anonymity for trust.
+See the real colors of player's votes during meetings.
 
-#### Game Options
-
-| Name | Description | Type | Default |
-| --- | --- | --- | --- |
-| Publicity Amount | How many Publicity modifiers can be assigned | Number | 0 (None) |
+| Name | Default |
+| --- | --- |
+| Publicity Amount | 0 |
