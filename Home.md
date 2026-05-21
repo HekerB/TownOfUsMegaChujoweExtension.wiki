@@ -1,4 +1,4 @@
-﻿# Town of Us Mega Chujowe Extension Roles & Modifiers
+# Town of Us Mega Chujowe Extension Roles & Modifiers
 
 ---
 
@@ -8,17 +8,17 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Falcon](#falcon) | Investigative | [Astral](#astral) | Concealing | [Lawyer](#lawyer) | Benign | [Child](#child) | Universal |
 | [Sage](#sage) | Investigative | [Speedy](#speedy) | Concealing | [Shifter](#shifter) | Benign | [Clueless](#clueless) | Universal |
-| [Vanisher](#vanisher) | Investigative | [Detonator](#detonator) | Killing | [Bounty Hunter](#bounty-hunter) | Evil | [Drunk](#drunk) | Universal |
-| [Vampire Hunter](#vampire-hunter) | Killing | [Kamikaze](#kamikaze) | Killing | [Pirate](#pirate) | Evil | [Spiteful](#spiteful) | Universal |
-| [President](#president) | Power | [Outlaw](#outlaw) | Killing | [Pope](#pope) | Evil | [Lucky](#lucky) | Impostor |
-| [Bodyguard](#bodyguard) | Protective | [Witch](#witch) | Killing | [Vulture](#vulture) | Evil | [Venomous](#venomous) | Neutral Killing |
-| [Gardener](#gardener) | Protective | [Poisoner](#poisoner) | Power | [Doppelganger](#doppelganger) | Killing | [Death Note](#death-note) | Neutral Killing |
-| [Doctor](#doctor) | Support | [RC-XD](#rc-xd) | Power | [Pelican](#pelican) | Killing | [Publicity](#publicity) | Crewmate |
-| [Evoker](#evoker) | Support | [Wraith](#wraith) | Power | [Serial Killer](#serial-killer) | Killing | | |
-| [Forestaller](#forestaller) | Support | [Charlatan](#charlatan) | Support | [Shroud](#shroud) | Killing | | |
-| [Mirage](#mirage) | Support | [Hacker](#hacker) | Support | [Arcanist](#arcanist) | Outlier | | |
-| [Portalmaker](#portalmaker) | Support | [Injector](#injector) | Support | [Infiltrator](#infiltrator) | Outlier | | |
-| [Trapper](#trapper) | Support | | | | | | |
+| [Vanisher](#vanisher) | Investigative | [Sniper](#sniper) | Concealing | [Bounty Hunter](#bounty-hunter) | Evil | [Drunk](#drunk) | Universal |
+| [Vampire Hunter](#vampire-hunter) | Killing | [Detonator](#detonator) | Killing | [Pirate](#pirate) | Evil | [Spiteful](#spiteful) | Universal |
+| [President](#president) | Power | [Kamikaze](#kamikaze) | Killing | [Pope](#pope) | Evil | [Lucky](#lucky) | Impostor |
+| [Bodyguard](#bodyguard) | Protective | [Outlaw](#outlaw) | Killing | [Vulture](#vulture) | Evil | [Venomous](#venomous) | Neutral Killing |
+| [Gardener](#gardener) | Protective | [Witch](#witch) | Killing | [Doppelganger](#doppelganger) | Killing | [Death Note](#death-note) | Neutral Killing |
+| [Doctor](#doctor) | Support | [Poisoner](#poisoner) | Power | [Pelican](#pelican) | Killing | [Publicity](#publicity) | Crewmate |
+| [Evoker](#evoker) | Support | [RC-XD](#rc-xd) | Power | [Serial Killer](#serial-killer) | Killing | | |
+| [Forestaller](#forestaller) | Support | [Wraith](#wraith) | Power | [Shroud](#shroud) | Killing | | |
+| [Mirage](#mirage) | Support | [Charlatan](#charlatan) | Support | [Arcanist](#arcanist) | Outlier | | |
+| [Portalmaker](#portalmaker) | Support | [Hacker](#hacker) | Support | [Infiltrator](#infiltrator) | Outlier | | |
+| [Trapper](#trapper) | Support | [Injector](#injector) | Support | | | | |
 
 ---
 
@@ -244,6 +244,21 @@ Activate a temporary speed boost to pull off quick kills and escape.
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sniper_Role_Icon.png" />Sniper
+
+Enter aiming mode to snipe targets remotely. While aiming, your camera zooms out and you stand in place. Can be cancelled.
+
+| Name | Default |
+| --- | --- |
+| Snipe Cooldown | 35s |
+| Aim Duration | 15s |
+| Zoom Distance | 6.0x |
+| Can Cancel | True |
+
+*Note: Art for the Sniper role icon by Atony. Shoot button icon by Sidemen. Shot sound is from Fortnite.*
+
+---
+
 ## Impostor Killing
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" />Detonator
@@ -257,6 +272,8 @@ Attach a C4 bomb to a player. Detonate it manually to eliminate the target and a
 | Detonation Radius | 0.2x |
 | Max Kills | 3 |
 | Can Vent | True |
+
+*Note: The beeping sound is from Counter Strike.*
 
 ---
 
@@ -304,7 +321,7 @@ Cast spells on players. Spellbound players die after a configured number of meet
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Poisoner_Icon.png" />Poisoner
 
-Poison players on contact (delayed death) or use Vine to remotely kill the nearest player in range.
+Poison players on contact (delayed death) or use Vine to remotely target and kill a player. While seeking a target, the camera zooms out.
 
 | Name | Default |
 | --- | --- |
@@ -312,8 +329,9 @@ Poison players on contact (delayed death) or use Vine to remotely kill the neare
 | Vine Cooldown | 30s |
 | Can Vent | True |
 | Poison Duration | 5s |
+| Vine Enabled | True |
 | Vine Duration | 3s |
-| Vine Range | 5.0x |
+| Vine Seeking Duration | 10s |
 
 ---
 
