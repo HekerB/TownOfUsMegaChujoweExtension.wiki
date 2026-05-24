@@ -8,7 +8,8 @@
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Falcon_Role_Icon.png" width="22" /> [Falcon](#falcon)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Astral_Role_Icon.png" width="22" /> [Astral](#astral)<br>_Concealing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lawyer_Role_Icon.png" width="22" /> [Lawyer](#lawyer)<br>_Benign_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Child_Modifier_Icon.png" width="22" /> [Child](#child)<br>_Universal_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sage_Icon.png" width="22" /> [Sage](#sage)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Speedy_Role_Icon.png" width="22" /> [Speedy](#speedy)<br>_Concealing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shifter_Role_Icon.png" width="22" /> [Shifter](#shifter)<br>_Benign_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Clueless_Modifier_Icon.png" width="22" /> [Clueless](#clueless)<br>_Universal_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vanisher_Role_Icon.png" width="22" /> [Vanisher](#vanisher)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" width="22" /> [Detonator](#detonator)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/BountyHunter_Role_Icon.png" width="22" /> [Bounty Hunter](#bounty-hunter)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Drunk_Modifier_Icon.png" width="22" /> [Drunk](#drunk)<br>_Universal_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/SpiritMaster_Role_Icon.png" width="22" /> [Spirit Master](#spirit-master)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/GunGame_Role_Icon.png" width="22" /> [Gun Game](#gun-game)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/BountyHunter_Role_Icon.png" width="22" /> [Bounty Hunter](#bounty-hunter)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Drunk_Modifier_Icon.png" width="22" /> [Drunk](#drunk)<br>_Universal_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vanisher_Role_Icon.png" width="22" /> [Vanisher](#vanisher)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" width="22" /> [Detonator](#detonator)<br>_Killing_ | | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/VampireHunter_Role_Icon.png" width="22" /> [Vampire Hunter](#vampire-hunter)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Kamikaze_Role_Icon.png" width="22" /> [Kamikaze](#kamikaze)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pirate_Role_Icon.png" width="22" /> [Pirate](#pirate)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Spiteful_Modifier_Icon.png" width="22" /> [Spiteful](#spiteful)<br>_Universal_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/President_Role_Icon.png" width="22" /> [President](#president)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Outlaw_Role_Icon.png" width="22" /> [Outlaw](#outlaw)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pope_Role_Icon.png" width="22" /> [Pope](#pope)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lucky_Modifier_Icon.png" width="22" /> [Lucky](#lucky)<br>_Impostor_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Bodyguard_Icon.png" width="22" /> [Bodyguard](#bodyguard)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Witch_Role_Icon.png" width="22" /> [Witch](#witch)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vulture_Icon.png" width="22" /> [Vulture](#vulture)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Venomous_Modifier_Icon.png" width="22" /> [Venomous](#venomous)<br>_Neutral Killing_ |
@@ -62,6 +63,19 @@ Vanish to turn invisible and observe suspects. Impostor and Neutral roles get an
 | Detection Enabled | True |
 | Detection Radius | 5.0x |
 | Notification Cooldown | 5s |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/SpiritMaster_Role_Icon.png" />Spirit Master
+
+Mediate with dead players to reveal spirits and link them with arrows until the next meeting.
+
+| Name | Default |
+| --- | --- |
+| Mediate Cooldown | 10s |
+| Reveal Mediate Appearance | True |
+| Arrow Visibility | Both |
+| Who Is Revealed | Oldest Dead |
 
 ---
 
@@ -332,6 +346,20 @@ Poison players on contact (delayed death) or use Vine to remotely target and kil
 | Vine Enabled | True |
 | Vine Duration | 3s |
 | Vine Seeking Duration | 10s |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/GunGame_Role_Icon.png" />Gun Game
+
+Change into a random non-power Impostor role after enough kills. Guessing and role retention behavior are configurable.
+
+| Name | Default |
+| --- | --- |
+| Gun Game Must Be Guessed As | Gun Game or Current Role |
+| Keep Current Role After Meeting | True |
+| Kills Needed To Change Role | 1 |
+| Max Remembered Roles | 0 (Unlimited) |
+| Avoid Existing Impostor Roles | True |
 
 ---
 
