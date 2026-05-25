@@ -16,7 +16,7 @@
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Gardener_Role_Icon.png" width="22" /> [Gardener](#gardener)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sniper_Role_Icon.png" width="22" /> [Sniper](#sniper)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pelican_Role_Icon.png" width="22" /> [Pelican](#pelican)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Publicity_Modifier_Icon.png" width="22" /> [Publicity](#publicity)<br>_Crewmate_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doctor_Role_Icon.png" width="22" /> [Doctor](#doctor)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Poisoner_Icon.png" width="22" /> [Poisoner](#poisoner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/SerialKiller_Role_Icon.png" width="22" /> [Serial Killer](#serial-killer)<br>_Killing_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Evoker_Role_Icon.png" width="22" /> [Evoker](#evoker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/RC-XD_Icon.png" width="22" /> [RC-XD](#rc-xd)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" width="22" /> [Shroud](#shroud)<br>_Killing_ | |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Forestaller_Role_Icon.png" width="22" /> [Forestaller](#forestaller)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Wraith_Role_Icon.png" width="22" /> [Wraith](#wraith)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" width="22" /> [Arcanist](#arcanist)<br>_Outlier_ | |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Forestaller_Role_Icon.png" width="22" /> [Forestaller](#forestaller)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/TouMegaChujoweExtension/Resources/Loner_Role_Icon.png" width="22" /> [Loner](#loner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" width="22" /> [Arcanist](#arcanist)<br>_Outlier_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Mirage_Role_Icon.png" width="22" /> [Mirage](#mirage)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Charlatan_Role_Icon.png" width="22" /> [Charlatan](#charlatan)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Jackal_Role_Icon.png" width="22" /> [Infiltrator](#infiltrator)<br>_Outlier_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/PortalMaker.png" width="22" /> [Portalmaker](#portalmaker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Hacker_Role.png" width="22" /> [Hacker](#hacker)<br>_Support_ | | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Trapper_Role_Icon.png" width="22" /> [Trapper](#trapper)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Injector_Role_Icon.png" width="22" /> [Injector](#injector)<br>_Support_ | | |
@@ -377,6 +377,20 @@ Deploy a remote-controlled explosive car. Drive it with arrow keys and detonate 
 | Allow Early Detonation | True |
 | Can Use In First Round | False |
 | Can Vent | True |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/TouMegaChujoweExtension/Resources/Loner_Role_Icon.png" />Loner
+
+Start with one fewer Impostor teammate than the lobby setting. During meetings, select a living non-Impostor to recruit them into the Impostor team after the meeting. Loner can also break cover after enough kills and become a random Impostor role.
+
+| Name | Default |
+| --- | --- |
+| Loner Becomes Random Impostor Role | True |
+| Kills Needed To Change Role | 2 |
+| Recruited Impostor Becomes Assassin | False |
+| Recruit Becomes Traitor | True |
+| Avoid Impostor Roles Used This Game | True |
 
 ---
 
