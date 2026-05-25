@@ -327,7 +327,7 @@ Enter aiming mode to snipe targets remotely. While aiming, your camera zooms out
 | Zoom Distance | 6.0x |
 | Can Cancel | True |
 
-*Note: Art for the Sniper role icon by Atony. Shoot button icon by Sidemen. Shot sound is from Fortnite.*
+*Note: Art for the Sniper role icon by Atony. Shot sound is from Fortnite.*
 
 ---
 
@@ -365,7 +365,7 @@ Change into a random non-power Impostor role after enough kills. Guessing and ro
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/RC-XD_Icon.png" />RC-XD
 
-Deploy a remote-controlled explosive car. Drive it with arrow keys and detonate near enemies. Sounds ripped from Sidemen videos.
+Deploy a remote-controlled explosive car. Drive it with arrow keys and detonate near enemies. Driving audio comes from a free sound library, and the explosion sound uses a Minecraft Creeper explosion.
 
 | Name | Default |
 | --- | --- |
@@ -592,6 +592,8 @@ Kill everyone to win alone. Can optionally kill players in vents.
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" />Shroud
 
 Mark a player with a deadly trap. Anyone who interacts with them dies. If no one does, the marked player dies at the meeting.
+
+*Note: Shroud visuals are sourced from/inspired by Town of Salem assets.*
 
 | Name | Default |
 | --- | --- |
