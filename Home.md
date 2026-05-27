@@ -7,18 +7,18 @@
 | **Crewmate Roles** | **Impostor Roles** | **Neutral Roles** | **Modifiers** |
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Falcon_Role_Icon.png" width="22" /> [Falcon](#falcon)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Astral_Role_Icon.png" width="22" /> [Astral](#astral)<br>_Concealing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lawyer_Role_Icon.png" width="22" /> [Lawyer](#lawyer)<br>_Benign_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Child_Modifier_Icon.png" width="22" /> [Child](#child)<br>_Universal_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sage_Icon.png" width="22" /> [Sage](#sage)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Speedy_Role_Icon.png" width="22" /> [Speedy](#speedy)<br>_Concealing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shifter_Role_Icon.png" width="22" /> [Shifter](#shifter)<br>_Benign_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Clueless_Modifier_Icon.png" width="22" /> [Clueless](#clueless)<br>_Universal_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sage_Icon.png" width="22" /> [Sage](#sage)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Burrower_Role_Icon.png" width="22" /> [Burrower](#burrower)<br>_Concealing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shifter_Role_Icon.png" width="22" /> [Shifter](#shifter)<br>_Benign_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Clueless_Modifier_Icon.png" width="22" /> [Clueless](#clueless)<br>_Universal_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/SpiritMaster_Role_Icon.png" width="22" /> [Spirit Master](#spirit-master)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/GunGame_Role_Icon.png" width="22" /> [Gun Game](#gun-game)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/BountyHunter_Role_Icon.png" width="22" /> [Bounty Hunter](#bounty-hunter)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Drunk_Modifier_Icon.png" width="22" /> [Drunk](#drunk)<br>_Universal_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vanisher_Role_Icon.png" width="22" /> [Vanisher](#vanisher)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" width="22" /> [Detonator](#detonator)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pirate_Role_Icon.png" width="22" /> [Pirate](#pirate)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Spiteful_Modifier_Icon.png" width="22" /> [Spiteful](#spiteful)<br>_Universal_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/VampireHunter_Role_Icon.png" width="22" /> [Vampire Hunter](#vampire-hunter)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Kamikaze_Role_Icon.png" width="22" /> [Kamikaze](#kamikaze)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pope_Role_Icon.png" width="22" /> [Pope](#pope)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lucky_Modifier_Icon.png" width="22" /> [Lucky](#lucky)<br>_Impostor_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vanisher_Role_Icon.png" width="22" /> [Vanisher](#vanisher)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" width="22" /> [Detonator](#detonator)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Joker_Role_Icon.png" width="22" /> [Joker](#joker)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Spiteful_Modifier_Icon.png" width="22" /> [Spiteful](#spiteful)<br>_Universal_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/VampireHunter_Role_Icon.png" width="22" /> [Vampire Hunter](#vampire-hunter)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Kamikaze_Role_Icon.png" width="22" /> [Kamikaze](#kamikaze)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pirate_Role_Icon.png" width="22" /> [Pirate](#pirate)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lucky_Modifier_Icon.png" width="22" /> [Lucky](#lucky)<br>_Impostor_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/President_Role_Icon.png" width="22" /> [President](#president)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Outlaw_Role_Icon.png" width="22" /> [Outlaw](#outlaw)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vulture_Icon.png" width="22" /> [Vulture](#vulture)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Venomous_Modifier_Icon.png" width="22" /> [Venomous](#venomous)<br>_Neutral Killing_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Bodyguard_Icon.png" width="22" /> [Bodyguard](#bodyguard)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Witch_Role_Icon.png" width="22" /> [Witch](#witch)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doppelganger_Icon.png" width="22" /> [Doppelganger](#doppelganger)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Death_Note_Icon.png" width="22" /> [Death Note](#death-note)<br>_Neutral Killing_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Gardener_Role_Icon.png" width="22" /> [Gardener](#gardener)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sniper_Role_Icon.png" width="22" /> [Sniper](#sniper)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pelican_Role_Icon.png" width="22" /> [Pelican](#pelican)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Publicity_Modifier_Icon.png" width="22" /> [Publicity](#publicity)<br>_Crewmate_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doctor_Role_Icon.png" width="22" /> [Doctor](#doctor)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Poisoner_Icon.png" width="22" /> [Poisoner](#poisoner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/SerialKiller_Role_Icon.png" width="22" /> [Serial Killer](#serial-killer)<br>_Killing_ | |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Evoker_Role_Icon.png" width="22" /> [Evoker](#evoker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/RC-XD_Icon.png" width="22" /> [RC-XD](#rc-xd)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" width="22" /> [Shroud](#shroud)<br>_Killing_ | |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Forestaller_Role_Icon.png" width="22" /> [Forestaller](#forestaller)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/TouMegaChujoweExtension/Resources/Loner_Role_Icon.png" width="22" /> [Loner](#loner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" width="22" /> [Arcanist](#arcanist)<br>_Outlier_ | |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Mirage_Role_Icon.png" width="22" /> [Mirage](#mirage)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Charlatan_Role_Icon.png" width="22" /> [Charlatan](#charlatan)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Jackal_Role_Icon.png" width="22" /> [Infiltrator](#infiltrator)<br>_Outlier_ | |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/PortalMaker.png" width="22" /> [Portalmaker](#portalmaker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Hacker_Role.png" width="22" /> [Hacker](#hacker)<br>_Support_ | | |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Bodyguard_Icon.png" width="22" /> [Bodyguard](#bodyguard)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Witch_Role_Icon.png" width="22" /> [Witch](#witch)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Baker_Role_Icon.png" width="22" /> [Baker / Famine](#baker--famine)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Death_Note_Icon.png" width="22" /> [Death Note](#death-note)<br>_Neutral Killing_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Gardener_Role_Icon.png" width="22" /> [Gardener](#gardener)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sniper_Role_Icon.png" width="22" /> [Sniper](#sniper)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doppelganger_Icon.png" width="22" /> [Doppelganger](#doppelganger)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Publicity_Modifier_Icon.png" width="22" /> [Publicity](#publicity)<br>_Crewmate_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doctor_Role_Icon.png" width="22" /> [Doctor](#doctor)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Poisoner_Icon.png" width="22" /> [Poisoner](#poisoner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pelican_Role_Icon.png" width="22" /> [Pelican](#pelican)<br>_Killing_ | |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Evoker_Role_Icon.png" width="22" /> [Evoker](#evoker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/RC-XD_Icon.png" width="22" /> [RC-XD](#rc-xd)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/SerialKiller_Role_Icon.png" width="22" /> [Serial Killer](#serial-killer)<br>_Killing_ | |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Forestaller_Role_Icon.png" width="22" /> [Forestaller](#forestaller)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/TouMegaChujoweExtension/Resources/Loner_Role_Icon.png" width="22" /> [Loner](#loner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" width="22" /> [Shroud](#shroud)<br>_Killing_ | |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Mirage_Role_Icon.png" width="22" /> [Mirage](#mirage)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Charlatan_Role_Icon.png" width="22" /> [Charlatan](#charlatan)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Arcanist_Role_Icon.png" width="22" /> [Arcanist](#arcanist)<br>_Outlier_ | |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/PortalMaker.png" width="22" /> [Portalmaker](#portalmaker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Hacker_Role.png" width="22" /> [Hacker](#hacker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Jackal_Role_Icon.png" width="22" /> [Infiltrator](#infiltrator)<br>_Outlier_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Trapper_Role_Icon.png" width="22" /> [Trapper](#trapper)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Injector_Role_Icon.png" width="22" /> [Injector](#injector)<br>_Support_ | | |
 
 ---
@@ -245,6 +245,22 @@ Phase through walls. Teleport back after a delay. You must eliminate a target wh
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Burrower_Role_Icon.png" />Burrower
+
+Dig underground after a short delay, travel hidden, then emerge to create a linked vent pair. Burrows can be limited or unlimited.
+
+| Name | Default |
+| --- | --- |
+| Underground Max Speed | 1.25x |
+| Enter Vent Delay | 3s |
+| Dig Duration | 10s |
+| Dig Cooldown | 25s |
+| Max Burrows | 0 (Unlimited) |
+| Emerge Low Vision Duration | 5s |
+| Vents Stay After Meeting | False |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Speedy_Role_Icon.png" />Speedy
 
 Activate a temporary speed boost to pull off quick kills and escape.
@@ -382,12 +398,12 @@ Deploy a remote-controlled explosive car. Drive it with arrow keys and detonate 
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/TouMegaChujoweExtension/Resources/Loner_Role_Icon.png" />Loner
 
-Start with one fewer Impostor teammate than the lobby setting. During meetings, select a living non-Impostor to recruit them into the Impostor team after the meeting. Loner can also break cover after enough kills and become a random Impostor role.
+Start with one fewer Impostor teammate than the lobby setting. During meetings, select a living non-Impostor to recruit them into the Impostor team after the meeting. Loner can also break cover after enough kills and become a random Impostor role, but cannot become an Impostor Power or Impostor Killing role.
 
 | Name | Default |
 | --- | --- |
 | Loner Becomes Random Impostor Role | True |
-| Kills Needed To Change Role | 2 |
+| Kills After Recruit Needed To Gain New Role | 2 |
 | Recruited Impostor Becomes Assassin | False |
 | Recruit Becomes Traitor | True |
 | Avoid Impostor Roles Used This Game | True |
@@ -513,6 +529,21 @@ Hunt assigned targets. Can only kill assigned targets. Eliminate all targets to 
 
 ---
 
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Joker_Role_Icon.png" />Joker
+
+Place clones of living players. When killers destroy enough clones, Joker completes the objective and either wins alone or wins with the round winners.
+
+| Name | Default |
+| --- | --- |
+| Clone Kills Needed To Win | 4 |
+| Clone Cooldown | 25s |
+| Max Clones | 3 |
+| Reset Clones Each Meeting | True |
+| Can Move With Tablet | False |
+| Win Condition | Ends Game (Solo) |
+
+---
+
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pirate_Role_Icon.png" />Pirate
 
 Challenge players to Rock-Paper-Scissors duels during meetings. Win enough duels to win.
@@ -528,14 +559,16 @@ Challenge players to Rock-Paper-Scissors duels during meetings. Win enough duels
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pope_Role_Icon.png" />Pope
 
-Canonize all living players, then trigger Divine Judgement â€” a countdown that kills everyone if it reaches zero.
+Give cream cake to every living non-Pope. Once everyone is marked, use Sanctify. If the countdown reaches zero, everyone except Pope dies and Pope wins.
 
 | Name | Default |
 | --- | --- |
-| Canonize Cooldown | 25s |
-| Max Canonizations | 15 |
-| Canonize Interactions | True |
-| Judgement Duration | 45s |
+| Cream Cake Cooldown | 25s |
+| Max Cream Cakes | 15 |
+| Cream Cake Interactions | True |
+| Sanctify Countdown Duration | 45s |
+
+*Asset note: Pope role icon and Sanctify button by CraftR. Tarot card asset by Xinav's.*
 
 ---
 
@@ -556,6 +589,21 @@ Eat dead bodies to win. Optionally use Scavenge for arrows to corpses. If win co
 ---
 
 ## Neutral Killing
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Baker_Role_Icon.png" />Baker / Famine
+
+Baker gives bread to living players and sees bread marks. Breaded deaths trigger alerts. Give enough bread, or roll Instant Famine, to become Famine. Famine is invincible, can first starve only breaded players, and can starve anyone after all breaded players die.
+
+| Name | Default |
+| --- | --- |
+| Instant Famine Chance | 0% |
+| Give Cooldown | 25s |
+| Bread Needed | 3 |
+| Announce Famine Transformation | True |
+| Starve Cooldown | 25s |
+| Famine Can Vent | False |
+
+---
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doppelganger_Icon.png" />Doppelganger
 
