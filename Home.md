@@ -12,8 +12,9 @@
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vanisher_Role_Icon.png" width="22" /> [Vanisher](#vanisher)<br>_Investigative_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Detonator_Role_Icon.png" width="22" /> [Detonator](#detonator)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Joker_Role_Icon.png" width="22" /> [Joker](#joker)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Spiteful_Modifier_Icon.png" width="22" /> [Spiteful](#spiteful)<br>_Universal_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/VampireHunter_Role_Icon.png" width="22" /> [Vampire Hunter](#vampire-hunter)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Kamikaze_Role_Icon.png" width="22" /> [Kamikaze](#kamikaze)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pirate_Role_Icon.png" width="22" /> [Pirate](#pirate)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Lucky_Modifier_Icon.png" width="22" /> [Lucky](#lucky)<br>_Impostor_ |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/President_Role_Icon.png" width="22" /> [President](#president)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Outlaw_Role_Icon.png" width="22" /> [Outlaw](#outlaw)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Vulture_Icon.png" width="22" /> [Vulture](#vulture)<br>_Evil_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Venomous_Modifier_Icon.png" width="22" /> [Venomous](#venomous)<br>_Neutral Killing_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Bodyguard_Icon.png" width="22" /> [Bodyguard](#bodyguard)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Witch_Role_Icon.png" width="22" /> [Witch](#witch)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Baker_Role_Icon.png" width="22" /> [Baker / Famine](#baker--famine)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Death_Note_Icon.png" width="22" /> [Death Note](#death-note)<br>_Neutral Killing_ |
-| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Gardener_Role_Icon.png" width="22" /> [Gardener](#gardener)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sniper_Role_Icon.png" width="22" /> [Sniper](#sniper)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doppelganger_Icon.png" width="22" /> [Doppelganger](#doppelganger)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Publicity_Modifier_Icon.png" width="22" /> [Publicity](#publicity)<br>_Crewmate_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Bodyguard_Icon.png" width="22" /> [Bodyguard](#bodyguard)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Witch_Role_Icon.png" width="22" /> [Witch](#witch)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Baker_Role_Icon.png" width="22" /> <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Famine_Role_Icon.png" width="22" /> [Baker / Famine](#baker--famine)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Death_Note_Icon.png" width="22" /> [Death Note](#death-note)<br>_Neutral Killing_ |
+| <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Gardener_Role_Icon.png" width="22" /> [Gardener](#gardener)<br>_Protective_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Sniper_Role_Icon.png" width="22" /> [Sniper](#sniper)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Soul_Role_Icon.png" width="22" /> <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Soul_Role_Icon.png" width="22" /> [Soul Collector / Death](#soul-collector--death)<br>_Killing_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Publicity_Modifier_Icon.png" width="22" /> [Publicity](#publicity)<br>_Crewmate_ |
+| | | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Berserker_Role_Icon.png" width="22" /> <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/War_Role_Icon.png" width="22" /> [Berserker / War](#berserker--war)<br>_Killing_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Doctor_Role_Icon.png" width="22" /> [Doctor](#doctor)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Poisoner_Icon.png" width="22" /> [Poisoner](#poisoner)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pelican_Role_Icon.png" width="22" /> [Pelican](#pelican)<br>_Killing_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Evoker_Role_Icon.png" width="22" /> [Evoker](#evoker)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/GunGame_Role_Icon.png" width="22" /> [Gun Game](#gun-game)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/SerialKiller_Role_Icon.png" width="22" /> [Serial Killer](#serial-killer)<br>_Killing_ | |
 | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Forestaller_Role_Icon.png" width="22" /> [Forestaller](#forestaller)<br>_Support_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/RC-XD_Icon.png" width="22" /> [RC-XD](#rc-xd)<br>_Power_ | <img src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" width="22" /> [Shroud](#shroud)<br>_Killing_ | |
@@ -561,7 +562,7 @@ Challenge players to Rock-Paper-Scissors duels during meetings. Win enough duels
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Pope_Role_Icon.png" />Pope
 
-Give cream cake to every living non-Pope. Once everyone is marked, use Sanctify. If the countdown reaches zero, everyone except Pope dies and Pope wins.
+Give cream cake to every living non-Pope. Once everyone is marked, use Sanctify to purify everyone. If the countdown reaches zero, everyone except Pope dies and Pope wins.
 
 | Name | Default |
 | --- | --- |
@@ -592,9 +593,11 @@ Eat dead bodies to win. Optionally use Scavenge for arrows to corpses. If win co
 
 ## Neutral Killing
 
-### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Baker_Role_Icon.png" />Baker / Famine
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Baker_Role_Icon.png" /> <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Famine_Role_Icon.png" />Baker / Famine
 
 Baker gives bread to living players and sees bread marks. Breaded deaths trigger alerts. Give enough bread, or roll Instant Famine, to become Famine. Famine is invincible, can first starve only breaded players, and can starve anyone after all breaded players die.
+
+*Asset note: Baker role icon and bread assets by CraftR. Famine role icon by CraftR, from [Town-Of-Us-Mira-JK](https://github.com/JoaKing08/Town-Of-Us-Mira-JK).*
 
 | Name | Default |
 | --- | --- |
@@ -604,6 +607,44 @@ Baker gives bread to living players and sees bread marks. Breaded deaths trigger
 | Announce Famine Transformation | True |
 | Starve Cooldown | 25s |
 | Famine Can Vent | False |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Soul_Role_Icon.png" /> <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Soul_Role_Icon.png" />Soul Collector / Death
+
+Soul Collector is a Neutral Apocalypse role. Use Reap to mark targets; if a marked target dies before the deadline, you gain a soul. Collect enough souls, or roll Instant Death, to become Death. Death is invincible, cannot be guessed, can only die by exile, kills without a jump animation, and leaves bodies that cannot be reported. Doctor and Cleric cleanse can remove Reap marks.
+
+*Asset note: Soul Collector role icon by [Asterisken [スター]](https://github.com/aasteriisken).*
+
+| Name | Default |
+| --- | --- |
+| Instant Death Chance | 0% |
+| Reap Cooldown | 25s |
+| Souls Needed To Become Death | 5 |
+| Max Active Reap Marks | 5 |
+| Reap Duration In Rounds | 2 |
+| Passive Souls Per Meeting | 1 |
+| Announce Death Transformation | True |
+| Death Kill Cooldown | 20s |
+| Death Can Vent | False |
+
+---
+
+### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/Berserker_Role_Icon.png" /> <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/main/Images/Icons/War_Role_Icon.png" />Berserker / War
+
+Berserker is a Neutral Apocalypse role. Each kill lowers your kill cooldown until you collect enough kills, or roll Instant War, to become War. War is invincible, cannot be guessed, can only die by exile, and can chain kills during a short spree window. If Apocalypse Wins Together is enabled, Apocalypse roles are treated as allies.
+
+*Asset note: Berserker and War role icons by [Asterisken [スター]](https://github.com/aasteriisken). Role concept based on [Town-Of-Us-Mira-JK](https://github.com/JoaKing08/Town-Of-Us-Mira-JK).*
+
+| Name | Default |
+| --- | --- |
+| Instant War Chance | 0% |
+| Berserker Initial Kill Cooldown | 25s |
+| Berserker Kill Cooldown Reduction | 5s |
+| Kills Needed To Become War | 4 |
+| Announce War Transformation | True |
+| War Can Vent | False |
+| War Killing Spree Duration | 1s |
 
 ---
 
@@ -655,7 +696,7 @@ Kill everyone to win alone. Can optionally kill players in vents.
 
 ### <img width="2.5%" src="https://raw.githubusercontent.com/HekerB/TownOfUsMegaChujoweExtension/dev-v2/Images/Icons/Shroud_Role_Icon.png" />Shroud
 
-Mark a player with a deadly trap. Anyone who interacts with them dies. If no one does, the marked player dies at the meeting.
+Turn a player into lethal bait. The first player who interacts with your shrouded target dies instead. If nobody triggers the trap before a meeting, the shrouded target dies shortly after the meeting starts.
 
 *Note: Shroud visuals are sourced from/inspired by Town of Salem assets.*
 
